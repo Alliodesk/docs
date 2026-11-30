@@ -1,59 +1,60 @@
 # 🧭 App Tour
 
-A map of every screen in DyorHQ so you always know where you are.
+DyorHQ has four tabs, a side menu and a handful of screens that open over them. This page shows where everything is.
 
-<figure><img src="../.gitbook/assets/device-mockup_1.5x_postspark_2026-09-23_12-00-13.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/00-home.png" alt="DyorHQ Home on Stellar testnet: balance card, the Deposit, Withdraw, Transfer and Disperse buttons, Allocation, Top Tokens and the Home, Swap, Earn and Launch tabs"><figcaption></figcaption></figure>
 
-## The tab bar
+## The tabs
 
-| Tab            | What's there                                                                                                     |
-| -------------- | ---------------------------------------------------------------------------------------------------------------- |
-| 🏠 **Home**    | Total value, quick actions (Bridge, Deposit, Withdraw, Transfer), Portfolio allocation, Top Tokens, My Holdings. |
-| 🔥 **Launch**  | The Launchpad: graduated coins, coins still on the curve, search, **New Launch** and **My Launchpad**.           |
-| 🔁 **Trade**   | Two modes under one tab, switched at the top: **Swap** (spot) and **Perps** (Perpl).                             |
-| 📸 **Moments** | The Moments feed (All / Collecting / Graduated), **Publish** and **My Moments**.                                 |
+| Tab        | What's there                                                                                                   |
+| ---------- | -------------------------------------------------------------------------------------------------------------- |
+| **Home**   | Your balance, quick actions, Top Tokens and My Holdings. See [Home & Portfolio](../wallet/home-and-portfolio.md). |
+| **Swap**   | Swap tokens at the best price across Soroswap, Aquarius and the Stellar DEX. See [Swap](../spot/swap.md).      |
+| **Earn**   | Lend XLM or USDC on Blend. See [Earn Overview](../earn/overview.md).                                           |
+| **Launch** | Browse, trade and launch coins. See [Launchpad Overview](../launchpad/overview.md).                            |
 
-Trade sits between Launch and Moments on purpose: it divides the two "coin" sections.
+## Home's quick actions
 
-## The Home header
+| Button       | Opens                                                                                      |
+| ------------ | ------------------------------------------------------------------------------------------ |
+| **Deposit**  | Your address as a QR code, with Copy and Share. On testnet, also **Fund with Friendbot**.  |
+| **Withdraw** | The Send sheet: send an asset to another address.                                          |
+| **Transfer** | Move an asset between your wallet (Spot) and Earn.                                         |
+| **Disperse** | Pay many addresses in one confirmation. Opens full screen.                                 |
 
-From left to right:
+Withdraw, Transfer and Disperse need an account that can sign on this iPhone. A watched address can't use them.
 
-* **☰ Menu**: opens the side menu (below).
-* **Search tokens…**: jumps to any token's detail page (price, 24h chart, your balance, Swap button).
-* **Refresh status**: a small relative time since the last refresh (for example "2 min"), or a warning icon if the last refresh failed.
-* **🔔 Notifications**: the in-app notification center, with an unread badge.
-* **Avatar**: opens your Profile. Watch-only sessions show an eye icon instead.
+## The side menu
 
-## The side menu (☰)
+Open it with **☰** on Home. "Spot" is the app's word for your wallet's own tokens and for swapping them, so the **Spot** row opens the Swap tab. Its first row is your profile: your photo and @handle, or your short Stellar address.
 
-| Item      | Subtitle in the app                 | Opens                 |
-| --------- | ----------------------------------- | --------------------- |
-| Home      | Balances and markets                | Home tab              |
-| Spot      | Swap across every Monad venue       | Trade tab, Swap mode  |
-| Perps     | Perpetuals on Perpl                 | Trade tab, Perps mode |
-| Launch    | Launch and trade new coins          | Launch tab            |
-| Moments   | Collect moments, graduate coins     | Moments tab           |
-| News      | Crypto headlines                    | Full-screen News      |
-| Portfolio | Volume, fees and P\&L across DyorHQ | Full-screen Portfolio |
-| Get Help  | Support and community               | Full-screen Support   |
+| Row           | What it holds                       |
+| ------------- | ----------------------------------- |
+| **Home**      | Balances and markets                |
+| **Spot**      | Swap across Stellar's venues        |
+| **Earn**      | Lend XLM and USDC on Blend          |
+| **Launch**    | Launch and trade coins on Stellar   |
+| **Disperse**  | Pay many addresses at once          |
+| **Portfolio** | Volume, fees and P\&L on Stellar    |
+| **Get Help**  |                                     |
 
-The profile row at the top opens **Profile**. The footer shows the app version and "Monad mainnet".
+The footer shows the app's version and the network: _Stellar testnet_.
 
-<figure><img src="../.gitbook/assets/device-mockup_1.5x_postspark_2026-09-24_10-55-13.png" alt=""><figcaption></figcaption></figure>
+## Screens that open over the tabs
 
-## Screens outside the tabs
+* **Profile**: tap your photo at the top right of Home, or the first row of the side menu. See [Profile & Settings](../wallet/profile-and-settings.md).
+* **Notifications**: the in-app notification center, behind **🔔** on Home. See [Notifications](../wallet/notifications-and-price-alerts.md).
+* **Portfolio**: your volume, fees and holdings over a period.
+* **Search**: find a listed token or a DyorHQ launch, or paste an address to add any Stellar token.
+* **Token pages** and **coin pages**: price, chart, your balance and the actions that apply.
 
-* **Profile**: wallet actions (Receive, Send, Recent Activity), every setting, network info, Sign Out and Delete Account. See [Profile & Settings](../wallet/profile-and-settings.md).
-* **Portfolio**: cumulative volume, fees, P\&L and trade counts by product and period, holdings (Assets / NFTs) and full activity. See [Home & Portfolio](../wallet/home-and-portfolio.md).
-* **News**: headlines from CoinDesk, Cointelegraph, Decrypt, The Defiant and The Block, filterable by source, opened in an in-app browser.
-* **Notifications**: everything the app has told you, grouped by day, filterable by kind.
-* **Get Help**: the Help Center (these docs), Getting Started, Risk Disclosures and Contracts & Addresses, email support, bug report, X, website, Terms of Use and Privacy Policy. See [Official Links & Support](../resources/official-links.md).
+## Review, then confirm
 
-## Conventions you'll see everywhere
+Every action that moves funds works the same way:
 
-* **Every wallet transaction goes through a confirmation sheet** that lists exactly what will be sent (amounts, venue, route, minimums) and then shows each step as it's sent and confirmed, with a **View** link to Monadscan. The exceptions are the bridge (its summary is the review), One-Click perp orders (signed by your Perpl trading key), and the one-time **Enable One-Click Trading** transaction (Profile → Perpl Trading). With Require Face ID on, each of them still asks for Face ID.
-* **Gains and losses always carry a sign or a word**, never colour alone. Green means Long / Up, red means Short / Down (legend under Profile → Appearance).
-* **Amounts use tabular figures** so columns line up.
-* **Pull to refresh** works on Home, Portfolio, Recent Activity and the Perps Portfolio. Swap and Perps refresh themselves (quotes every 15 seconds, Perpl every 8 seconds); Home also refreshes itself every 30 seconds.
-* **Watch-only** sessions can read everything, but every action ends in a "Sign in to trade" message, either on the button or in the confirmation sheet.
+1. You fill in a form: a swap, a send, a deposit, a launch, a dispersal.
+2. A **review** opens. It shows what you pay, what you receive, the network fee and anything the transaction enables.
+3. You tap the confirm button and approve once, with Face ID, Touch ID, your passcode or your passkey.
+4. A progress view follows each step until it settles.
+
+Nothing is signed or sent before you confirm. See [Self-Custody & Security](self-custody-and-security.md).

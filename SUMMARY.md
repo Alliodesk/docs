@@ -19,15 +19,12 @@
 
 * [🔄 Swap](spot/swap.md)
 * [📉 Slippage & Price Impact](spot/slippage-and-price-impact.md)
-* [🔎 Adding Any Monad Token](spot/adding-tokens.md)
+* [🔎 Adding Any Stellar Token](spot/adding-tokens.md)
 
-## 📈 Perpetuals
+## 🌱 Earn
 
-* [📊 Perps Overview](perps/overview.md)
-* [🏦 Deposit & Withdraw Collateral](perps/deposit-and-withdraw.md)
-* [👆 One-Click Trading](perps/one-click-trading.md)
-* [📝 Placing Orders](perps/placing-orders.md)
-* [🎛️ Managing Positions](perps/managing-positions.md)
+* [🏦 Earn Overview](earn/overview.md)
+* [↔️ Deposit & Withdraw](earn/deposit-and-withdraw.md)
 
 ## 🔥 Launchpad
 
@@ -38,23 +35,16 @@
 * [💸 Creator Fees & Holder Rewards](launchpad/fees-and-rewards.md)
 * [🗂️ My Launchpad](launchpad/my-launchpad.md)
 
-## 📸 Moments
+## 💸 Disperse
 
-* [🖼️ Moments Overview](moments/overview.md)
-* [📤 Publish a Moment](moments/publish-a-moment.md)
-* [🛍️ Collect a Moment](moments/collect-a-moment.md)
-* [⏳ Graduation & Vesting](moments/graduation-and-vesting.md)
-* [💵 Earnings, Fees & Buybacks](moments/earnings-and-fees.md)
-* [🗃️ My Moments](moments/my-moments.md)
+* [📤 Pay Many Addresses](disperse/pay-many-addresses.md)
 
 ## 👛 Wallet & Account
 
 * [🏠 Home & Portfolio](wallet/home-and-portfolio.md)
 * [📨 Send, Receive & Transfer](wallet/send-receive-transfer.md)
-* [🌉 Bridge](wallet/bridge.md)
-* [🔔 Notifications & Price Alerts](wallet/notifications-and-price-alerts.md)
+* [🔔 Notifications](wallet/notifications-and-price-alerts.md)
 * [⚙️ Profile & Settings](wallet/profile-and-settings.md)
-* [💬 DyorHQ Social](wallet/dyorhq-social.md)
 * [🚪 Export, Sign Out & Delete Account](wallet/export-sign-out-delete.md)
 
 ## 📚 Resources

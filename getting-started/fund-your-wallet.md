@@ -1,38 +1,53 @@
 # 💰 Fund Your Wallet
 
-DyorHQ runs on **Monad mainnet**. To do anything beyond watching, your wallet needs a little MON and whatever asset you want to trade with.
+DyorHQ runs on the Stellar testnet, so funding your wallet costs nothing. Test assets have no value.
 
 ## What you need
 
-| Asset    | Used for                                        | Notes                                                                                                                                                                                         |
-| -------- | ----------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **MON**  | Gas on every transaction                        | Keep some at all times. When you swap 100% of your MON, DyorHQ automatically keeps back enough MON to pay that swap's network fee, read live at the time (0.06 MON if the fee can't be read). |
-| **USDC** | Swaps, collecting Moments, Launchpad pair asset | Moments are priced and settled in USDC only.                                                                                                                                                  |
-| **AUSD** | Perps collateral, Launchpad pair asset          | Perpl's collateral. First deposit is at least 10 AUSD. If you hold MON but no AUSD, the Transfer sheet can swap MON → AUSD for you on the way in.                                             |
-| **aBIL** | Launchpad pair asset (tokenized T-bill stock)   | Coins paired with aBIL graduate on Monday Trade.                                                                                                                                              |
+| Asset    | What it's for                                                                                              |
+| -------- | ---------------------------------------------------------------------------------------------------------- |
+| **XLM**  | Network fees. Every transaction after your account's setup pays its fee from your own XLM. Also a launch pair asset, and the 10 XLM launch fee. |
+| **USDC** | Swapping, and launching or trading a coin paired with USDC.                                                |
 
-Other Monad tokens work for swapping, except coins from past Moments cohorts.
+DyorHQ pays the network fee of your account's setup only. Everything after that comes out of your XLM.
 
-## Your receive address
+## Option 1: Friendbot (free test XLM)
 
-1. On **Home**, tap **Deposit**. (Also: Profile → **Receive**.)
-2. The Receive sheet shows a QR code and your full address.
-3. Tap **Copy** or **Share**, or let the sender scan the QR.
+Friendbot is Stellar's testnet faucet: a service that hands out free test XLM. It gives each address **10,000 test XLM**, once.
 
-Send **only Monad-network assets** to this address. Sending from another chain without a bridge will not arrive.
+You can claim it in three places:
 
-<figure><img src="../.gitbook/assets/photo_2026-09-23 12.47.17.jpeg" alt="" width="295"><figcaption></figcaption></figure>
+* Onboarding's **Your first task** step: **Get 10,000 test XLM**.
+* The add-funds card on **Home**: **Fund with Friendbot**.
+* The **Deposit** sheet: **Fund with Friendbot**.
 
-## Ways to get funds onto Monad
+Once it arrives, Home shows _"Funds arrived"_ and suggests your first trade.
 
-* **From an exchange:** withdraw MON (or USDC) to your DyorHQ address on the Monad network, if your exchange supports Monad withdrawals.
-* **From another wallet on Monad:** send to your address as usual.
-* **From another chain:** tap **Bridge** on Home. DyorHQ's built-in bridge (powered by Aurora Intents) moves USDC and other assets from Ethereum, Base, Arbitrum, Optimism, Polygon, BNB Chain, Avalanche, Gnosis, Scroll or Berachain straight into your Monad wallet. See [Bridge](../wallet/bridge.md).
+## Option 2: Send test assets to your address
 
-## Check your balance
+1. On **Home**, tap **Deposit**. The sheet shows your address as a QR code and in full, with **Copy** and **Share**.
+2. Send test XLM, or any Stellar asset your account has enabled, to that address **on the Stellar testnet**.
 
-Your **Home** hero card shows total value, **Avail. Balance** (spot) and **In Use** (perps). The **My Holdings** card lists every token you hold with its value and 24h change. Home refreshes every 30 seconds and on pull-to-refresh.
+No memo is needed: the address is yours alone. Funds usually arrive in seconds.
 
-## Running low on gas
+### Enabling an asset
 
-If a transaction fails with **"Not enough MON to pay for gas."**, top up MON. Everything else can wait; gas can't.
+A Stellar account holds an asset only once it has enabled it (a _trustline_). USDC is enabled for you during setup; if an account doesn't have it yet, the Deposit sheet offers **Enable USDC to receive it**. Any other asset is enabled when you buy it in Swap, as part of that swap's review.
+
+Stellar holds **0.5 XLM** of your balance for each asset you enable. It's returned if you remove the asset.
+
+## Getting test USDC
+
+Swap some of your test XLM for USDC on the **Swap** tab. See [Swap](../spot/swap.md).
+
+{% hint style="info" %}
+On testnet, Blend's lending pool uses its own test USDC, marked **Blend test**. It isn't the USDC in your wallet. The Earn ticket offers a **Swap for Blend test USDC** button when you need it. See [Earn Overview](../earn/overview.md).
+{% endhint %}
+
+## Why some of your XLM is locked
+
+Stellar keeps a minimum balance in every account: **1 XLM** for the account and **0.5 XLM** for each enabled asset. At setup, DyorHQ sponsors this reserve for your new account and its USDC. The app shows this part as **locked** next to your XLM balance, and it can't be swapped or sent. Profile shows the exact figure for your account.
+
+## Dollar values
+
+Dollar figures in the app use mainnet market prices, so you can see what an amount would be worth. Testnet assets themselves have no value.

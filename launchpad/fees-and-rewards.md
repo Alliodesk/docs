@@ -1,41 +1,66 @@
 # 💸 Creator Fees & Holder Rewards
 
-Every launch chooses one of two fee modes at creation, and it can't be changed afterwards.
+Every launch earns fees from trading. At launch, the creator decides who gets the creator's side of them: the creator, or the coin's holders.
 
-| Fee mode                              | Shown as              | Who earns the creator side                            |
-| ------------------------------------- | --------------------- | ----------------------------------------------------- |
-| **Share fees with holders** (default) | "Shared with holders" | Every holder, pro-rata to balance, claimable any time |
-| **To creator**                        | "To creator"          | The launching wallet                                  |
+## What is collected
 
-The DyorHQ side is always 50% of the curve fee and early-buy tax; the creator side is the other 50% plus the whole creator tax.
+| When                 | Fee                                                                 | Split                                                                                |
+| -------------------- | ------------------------------------------------------------------- | ------------------------------------------------------------------------------------ |
+| **On the curve**     | 1% curve fee, plus the early-buy tax in the first 20 seconds        | 50% DyorHQ, 50% creator or holders                                                   |
+| **On the curve**     | Creator tax, 0% to 10%, set at launch                               | 100% creator or holders                                                              |
+| **After graduation** | The 0.3% Soroswap pool fee earned by DyorHQ's locked liquidity       | 50% DyorHQ, 50% creator or holders, in both the pair asset and the coin              |
 
-## Where fees come from
+After graduation there is no creator tax. Pool fees are collected hourly. A collection takes only the fees the locked position has earned, at most 0.5% of the position per round. The liquidity itself stays locked.
 
-| Source                     | Rate                                                        | Phase                                                                                                                                  |
-| -------------------------- | ----------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------- |
-| Curve trade fee            | 1%                                                          | Bonding                                                                                                                                |
-| Early-buy tax              | 98% (less the creator tax) / 25% / 3% / 0.3% in seconds 0–3 | Bonding                                                                                                                                |
-| Creator tax                | 0–10%                                                       | Bonding, and on Uniswap v4 pool swaps after graduation                                                                                 |
-| Pool fee (Uniswap v4 hook) | 1%                                                          | After graduation on Uniswap v4                                                                                                         |
-| Pool fee (Monday Trade)    | Monday's 1% tier                                            | After graduation on Monday Trade: earned by the locked position and harvested by DyorHQ, **not** distributed to the creator or holders |
+DyorHQ keeps the coins it collects from pool fees. It earns no holder rewards on them, and they aren't sold automatically.
 
-## Holder rewards (fee-sharing coins)
+## Fee sharing: creator or holders
 
-If you hold a fee-sharing coin, your share of its fees accrues in the pair asset.
+The **Share fees with holders** setting is chosen at launch and is **on by default**.
 
-* On the coin's page, **Your Holdings** shows **Pending rewards** and a **Claim Rewards** button. A **Queued for holders** line shows rewards that are one block away from being claimable. \
-  In **My Launchpad → Claimable Fees**, every fee-sharing coin with rewards ready to claim has a "TICKER rewards" row with a **Claim** button, plus **Claim All** when there's more than one thing to claim.
-* Rewards are settled to your balance before every transfer, so buying or selling never loses you what you've already earned.
-* After a Uniswap v4 graduation on the current launchpad, the holders' share of a pool swap's fee and creator tax (in the pair asset) goes to fee sharing in that same swap and becomes claimable a block later; only DyorHQ's part waits in the hook until the pool's fees are swept. On previous launchpads the holders' share also waits for that sweep.
+| Fee sharing | Who receives the creator's side                                                                                                       |
+| ----------- | ------------------------------------------------------------------------------------------------------------------------------------- |
+| **On**      | The coin's holders, as rewards. There are no creator fees to claim.                                                                   |
+| **Off**     | The creator, or the fee recipient the creator set. Fees wait in the launchpad until they're claimed.                                  |
 
-## Creator fees (to-creator coins)
+The coin's page shows which applies under **Creator Fees**.
 
-If you launched a coin with fee sharing **off**, your curve fees are **paid straight to your wallet on every trade**. After a Uniswap v4 graduation, your share of the pool fee and the creator tax collect in the DyorHQ hook and reach your wallet when the pool's fees are swept, which anyone can trigger; the coin's page shows what's **Waiting for a sweep**. After a Monday Trade graduation there's nothing more to collect: the pool's 1% fee goes to DyorHQ. The fee escrow only comes into play if a payment can't be delivered; that amount is then booked as claimable:
+## Holder rewards
 
-* On the coin's page, **Creator Fees** shows **Your claimable fees** and **Claim Creator Fees** (or "Nothing to claim yet, fees accrue as people trade your coin."). In the normal case this stays at zero because the fees already reached your wallet.
-* One claim sweeps undelivered fees across **all your launches paired in that asset** on the same launchpad. In **My Launchpad → Claimable Fees** you'll see one "Creator fees · \<PAIR>" row per pair asset and launchpad.
+With fee sharing on, rewards build up for everyone who holds the coin.
 
-## Fee recipient changes
+* On the curve they're paid in the pair asset. After graduation, holders also earn part of the pool fees, in the coin and in the pair asset.
+* Claim them with **Claim Rewards** under **Your Holdings** on the coin's page, or from [My Launchpad](my-launchpad.md).
+* Rewards just paid in are claimable from the next ledger, a few seconds later.
+* A coin's DEX pools are excluded from holder rewards once DyorHQ verifies them. Other contracts that hold the coin, such as lending markets and vaults, keep earning rewards that only they can claim.
 
-* A creator can hand their fee stream to another address on-chain.
-* For abandoned launches, DyorHQ can propose a new recipient with a **3-day timelock** and a 3-day window to execute, the "community takeover" mechanism. The current recipient can cancel a pending takeover.
+## Creator fees
+
+With fee sharing off, the creator earns the creator tax plus half of the curve fee and of any early-buy tax on every curve trade, and after graduation half of what the locked liquidity earns.
+
+* Claim them with **Claim Creator Fees** on the coin's page, or from My Launchpad.
+* The page shows the **Curve fee share**: the part of every curve trade's fee that goes to the creator, as a percent of the trade.
+
+## The fee recipient
+
+The account that receives a coin's creator fees is its **fee recipient**. It's the creator unless the creator set another at launch.
+
+### Changing it yourself
+
+The current recipient can hand the fees to another account with **Change Fee Recipient**.
+
+* _Curve fees earned so far stay with the current recipient. Pool fees not yet collected go to the new one._
+* The review shows **Pool fees not collected yet**. You can wait for the hourly collections to take them, or change now.
+* Fees earned before a change show as **Owed to you** and are collected with **Claim Owed Fees**.
+
+### A change proposed by DyorHQ
+
+DyorHQ's admin can propose a new recipient for a coin. The current recipient is protected:
+
+1. The page shows the **Proposed recipient** and when the change **Takes effect**: after a **3-day** notice.
+2. The current recipient can tap **Veto** at any time while the proposal is pending, which cancels it.
+3. If it isn't vetoed, the change can be applied with **Apply Change** during the **3 days** after the notice. After that it lapses.
+
+## Claims cost a network fee
+
+Each claim is its own transaction with its own network fee. If creator fees no longer go to you, the claim is refused: _"These creator fees now go to the coin's fee recipient, not to you."_

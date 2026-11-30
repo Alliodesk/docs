@@ -1,42 +1,65 @@
 # ⚙️ Profile & Settings
 
-**Where:** tap your avatar on Home, or the profile row at the top of the side menu.
+**Where:** tap your photo at the top right of Home, or the first row of the side menu.
 
-<figure><img src="../.gitbook/assets/device-mockup_1.5x_postspark_2026-09-28_09-46-21.png" alt=""><figcaption></figcaption></figure>
+## Your public profile
 
-## Header
+At the top of Profile, tap **Edit** to open **Edit Profile**.
 
-Your avatar (or initials), your display name or handle, "Signed in with \<method>" (or "Watching this address"), and your **Address** with a long-press menu: **Copy Address**, **View on Monadscan**.
+* **Handle**: a unique @handle. The screen checks availability as you type. Some names are reserved.
+* **Photo**: add one, or **Remove Photo**.
+
+Your handle and photo are **public**: people see them beside your launches and trades on DyorHQ. Without a handle, your short Stellar address shows in its place.
+
+* You can change your handle **once a day**. Clearing it counts as a change, so you can't set a new one for a day.
+* If DyorHQ's moderation hides your profile, other people no longer see it. You still do, and the screen says so.
+
+### Report or block another account
+
+Tap **•••** beside another account's name, for example a coin's creator.
+
+* **Report** sends its public profile to DyorHQ for review. Pick a reason: _Spam or scam_, _Pretending to be someone else_, _Offensive or abusive_ or _Something else_, with an optional note.
+* **Block** hides that account's handle and photo from you everywhere in the app. Unblock it under Profile → **Blocked Accounts**.
 
 ## Wallet
 
-| Row                 | Does                                         |
-| ------------------- | -------------------------------------------- |
-| **Receive**         | QR + address sheet                           |
-| **Send**            | Send sheet (disabled in watch-only)          |
-| **Recent Activity** | Chronological list of everything you've done |
+| Row                 | Opens                                                                 |
+| ------------------- | --------------------------------------------------------------------- |
+| **Address**         | Your Stellar address. Tap to copy.                                    |
+| **Receive**         | Your QR code and address                                              |
+| **Send**            | The Send sheet                                                        |
+| **Recent Activity** | Your activity on Stellar. See [Home & Portfolio](home-and-portfolio.md). |
 
 ## Settings
 
-| Row                     | What's inside                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                     |
-| ----------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **DyorHQ Social**       | Your handle, display name, bio and photo. See [DyorHQ Social](dyorhq-social.md).                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  |
-| **Manage Wallets**      | Address, sign-in method, account label, **View on Monadscan**, **Copy Address**, **Export Wallet** (**Export Recovery Phrase** for passkey accounts), network details (Chain: Monad mainnet, Chain ID: 143, RPC). Watch-only sessions get **Import an Existing Wallet** here.                                                                                                                                                                                                                                                                                                                                                                     |
-| **Security**            | **Passkeys** and **App Lock**: **Require Face ID** (or Touch ID). On by default for a new install on an iPhone with a passcode. When it is on, the app asks for Face ID (or your passcode) before every transaction is signed, One-Click perp orders included. It also asks before connecting Perpl trading, signing out, deleting your account or turning App Lock off. Passkey accounts don't use it, because their passkey is the lock. If no biometrics are enrolled and App Lock is off, the toggle is replaced by "No biometrics enrolled on this device." On an iPhone with only a passcode, App Lock starts on and asks for the passcode. |
-| **Notifications**       | Master switch, Swaps & Fills, Price Alerts, Manage Price Alerts. See [Notifications & Price Alerts](notifications-and-price-alerts.md).                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                           |
-| **Appearance**          | **System / Light / Dark**, plus the colour legend: green = Long / Up, red = Short / Down.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                         |
-| **Trading Preferences** | **Default Leverage** (1–50, default 2×; each market still caps it) and **Max Slippage** for perps market orders (0.1% / 0.5% / 1% / 2%, default 0.5%).                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            |
-| **Perpl Trading**       | Connect, enable one-click trading, reconnect, remove API key. See [One-Click Trading](../perps/one-click-trading.md).                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                             |
-| **Language**            | English. "DyorHQ follows your device language. More languages are coming."                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        |
-| **Support**             | The Get Help screen.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                              |
-| **Help Center**         | Opens these docs (dyorhq.gitbook.io/docs) in Safari.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                              |
-| **Terms of Use**        | Opens dyorhq.fun/terms.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                           |
-| **Privacy Policy**      | Opens dyorhq.fun/privacy.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                         |
+| Row                     | What it does                                                                                                         |
+| ----------------------- | -------------------------------------------------------------------------------------------------------------------- |
+| **Blocked Accounts**    | The accounts you've blocked, with **Unblock**.                                                                       |
+| **Manage Wallets**      | How this wallet is secured, and its export. See [Export, Sign Out & Delete Account](export-sign-out-delete.md).      |
+| **Security**            | **App Lock** (Require Face ID) and passkeys.                                                                         |
+| **Notifications**       | See [Notifications](notifications-and-price-alerts.md).                                                              |
+| **Appearance**          | The app's look.                                                                                               |
+| **Trading Preferences** | **Allow High Price Impact Buys**, off by default. See [Slippage & Price Impact](../spot/slippage-and-price-impact.md). |
+| **Language**            | System, or one of the app's languages.                                                                               |
+| **Support**             | Help and contact options. See [Official Links & Support](../resources/official-links.md).                            |
+| **Help Center**         | Opens these docs.                                                                                                    |
+| **Terms of Use**, **Privacy Policy** | Open on dyorhq.fun.                                                                                     |
 
 ## Network
 
-**Chain**: Monad mainnet · **RPC**: the host the app is talking to (rpc.monad.xyz by default).
+* **Chain**: _Stellar testnet_, with the **RPC** it uses.
+* **Stellar account**: opens your account's details.
 
-## Bottom of the screen
+On testnet the footer reads: _"Testnet balances have no value. Network fees come out of your test XLM; DyorHQ pays only your account's setup."_
 
-**Sign Out** (or **Stop Watching**; passkey accounts get **Forget This Device** instead) and **Delete Account**. See [Export, Sign Out & Delete Account](export-sign-out-delete.md).
+### Your Stellar account
+
+| Row                 | Shows                                                                                                         |
+| ------------------- | ------------------------------------------------------------------------------------------------------------- |
+| **Stellar address** | Your G… address. Tap to copy.                                                                                 |
+| **Minimum balance** | The XLM Stellar keeps in your account: 1 XLM for the account and 0.5 XLM for each enabled asset.             |
+| **Secured by**      | How your key is kept: your sign-in method.                                                                    |
+
+## Sign out and delete
+
+**Sign Out** and **Delete Account** are at the bottom of Profile. Read [Export, Sign Out & Delete Account](export-sign-out-delete.md) first: with some sign-in methods, only your own backup brings a wallet back.

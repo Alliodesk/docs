@@ -1,46 +1,55 @@
 # 🗂️ My Launchpad
 
-Your personal Launchpad dashboard: what you hold, what you launched, what you can claim.
+**Where:** Launch tab → **My Launchpad**.
 
-**Where:** Launch tab → **My Launchpad**
+My Launchpad gathers everything of yours on the launchpad: the coins you hold, the coins you launched, and what you can claim.
 
-<figure><img src="../.gitbook/assets/device-mockup_1.5x_postspark_2026-09-27_16-12-53.png" alt=""><figcaption></figcaption></figure>
+## Fees
 
-## Header
+The page has a summary at the top and a switch between **Holdings**, **Launches** and **Activity**.
 
-Your avatar and name (from DyorHQ Social if set), your address, and three stats:
+Three tiles sum up your creator fees:
 
-* **Portfolio**: USD value of the launch coins you hold
-* **Launched**: how many coins you've launched
-* **Holdings**: how many launch coins you hold
+* **Total fees**: received and claimable together.
+* **Received**: creator fees you have claimed.
+* **Claimable**: creator fees you can claim now, including those owed to you from before a fee recipient change.
 
-## Claimable Fees
+Holder rewards are claims of their own and aren't counted in these tiles.
 
-Everything you can claim right now:
+## Claims
 
-* **Creator fees · \<PAIR>**: one row per pair asset and launchpad, for coins you launched with fee sharing off (only fees that couldn't be paid straight to your wallet; normally zero). Fees held by an earlier launchpad get their own row marked "Retired launchpad". Each row is its own claim, and **Claim All** includes them.
-* **TICKER rewards**: one row per fee-sharing coin you hold that has rewards ready to claim
-* **Claim** on each row, or **Claim All** (shown when there's more than one thing to claim) to run every claim in one confirmation flow, one transaction per claim
+Each thing you can claim is a row with a **Claim** button:
 
-"Nothing to claim yet." when there's nothing.
+| Row                        | What it is                                                                 |
+| -------------------------- | -------------------------------------------------------------------------- |
+| **Creator fees · TICKER**  | Creator fees from a coin you receive fees for                              |
+| **TICKER rewards**         | Your holder rewards from a coin that shares its fees                       |
+| **Owed fees · XLM**        | Creator fees owed to you from before a coin's fee recipient changed        |
 
-## Tabs
+### Claim All
 
-### Holdings
+**Claim All** sends one transaction per claim, one after another, each with its own network fee.
 
-Each launch coin you hold with balance, market cap, pending rewards, USD value and **P\&L** computed from your own curve buys and sells (net invested vs current value, scanning back over the coin's age up to 30 days).
+* Each claim is approved on its own, so the review tells you how many prompts to expect: _"3 claims · each asks for Face ID"_.
+* Your phone checks that each claim pays you before it signs, and refuses anything else.
+* If your XLM can't cover the network fees of all the claims, the review says so and offers **Add XLM**.
 
-### Launches
+## Holdings
 
-"Coins You Launched": each with a **Shares fees** or **Creator fees** badge, progress to graduation or phase, and market cap.
+The launch coins you hold, each with your balance, its market cap and its progress: **N% to graduation**, **Graduation pending** (the curve is full and waiting to graduate) or graduated. Rows show any rewards waiting for you.
 
-### Activity
+## Coins You Launched
 
-"Your Launchpad Activity": your launches, buys and sells from the last 7 days.
+Every coin you created, with the same figures. Tap one to open its page.
 
-## Where else Launchpad shows up
+## Your Launchpad Activity
 
-* **Home → My Holdings → Launch**: your launch coins with progress or phase.
-* **Home** hero card: the **Launch** value in the Spot / Perps / Launch / Moments split.
-* **Portfolio → Launch**: volume, fees paid, P\&L and claimed fees for the period.
-* **Recent Activity** (Profile) and **Notifications**: "Launched $TICKER", "Bought TICKER", "Sold TICKER", "TICKER graduated", "Collected TICKER creator fees", "Claimed TICKER rewards", "Claimed all Launch earnings".
+Your recent activity on the launchpad.
+
+## Retired
+
+Coins you hold or launched on DyorHQ's retired launchpad. A coin still on its curve there can be sold, not bought, and its creator fees can still be claimed.
+
+## Dollar values
+
+Dollar figures use mainnet market prices. Testnet assets have no value.

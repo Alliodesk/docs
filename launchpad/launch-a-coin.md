@@ -1,74 +1,91 @@
 # 🚀 Launch a Coin
 
-**Where:** Launch tab → **New Launch** (the + button). You need a wallet that can sign, at least **5 MON** for the launch fee plus gas, and a little more if you add a developer buy.
+**Where:** Launch tab → **New Launch**.
 
-<figure><img src="../.gitbook/assets/device-mockup_1.5x_postspark_2026-09-27_15-50-13.png" alt=""><figcaption></figcaption></figure>
+## What you need
+
+* **10 XLM** for the launch fee, plus the network fee, on top of your account's minimum balance.
+* Your developer buy, if you make one, in the pair asset.
+
+If your XLM falls short, the screen says by how much before you reach the review: _"Not enough XLM: you need X XLM more. The 10 XLM launch fee, the network fee and your account's minimum balance come first."_
 
 ## The form
 
 ### Image
 
-Tap **Choose Image** and pick an image from your photos (square looks best). It's resized (max 640 px) and uploaded, and the link is written on-chain as the coin's logo. Uploading needs your DyorHQ Social connection, which happens automatically the first time (one signature, no fee).
-
-### Your Coin (preview)
-
-Once the form is valid, a live card shows your name, $TICKER, a **New** badge and "Pairs with \<PAIR>".
+Tap **Choose Image** and pick a picture. Square images look best. A preview card shows your coin as it will appear on the board.
 
 ### Coin
 
-* **Name**: at least 2 characters.
-* **Ticker**: 2–10 letters or digits, uppercase.
-* **Description**: optional.
+| Field           | Rules                                                                                                             |
+| --------------- | ----------------------------------------------------------------------------------------------------------------- |
+| **Name**        | Up to 32 bytes.                                                                                                   |
+| **Ticker**      | 2–10 letters (A–Z) or digits, without accents, spaces or symbols.                                                 |
+| **Description** | Up to 500 characters.                                                                                             |
 
-### Links
-
-**Website**, **X profile**, **Telegram** (all optional). They're stored on-chain and shown in the coin's About section.
+A ticker that reads like a widely traded token's (XLM, USDC, AQUA and so on) is refused: _"This ticker looks like USDC, a widely traded token this coin isn't. Choose another ticker."_
 
 ### Pairing
 
-* **Paired with**: MON, USDC, AUSD or aBIL. Only pairs approved on the factory are listed.
-* **Graduates on**: **Uniswap v4** (default) or **Monday Trade**. aBIL coins graduate on Monday Trade only, so the picker locks for that pair.
-* The footer tells you the live terms: _"Graduates to a locked \<VENUE> pool once the curve raises \<THRESHOLD> \<PAIR>. Launch fee 5 MON."_ For aBIL it adds that the coin graduates on Monday Trade and, if it stays stuck for a day, can move to a locked Uniswap v4 pool.
+Choose the asset your coin is priced in: **XLM** or **USDC**. The footer shows where it graduates and the target: _"Graduates to a Soroswap pool, liquidity locked forever, once the curve raises X."_
+
+### Links
+
+All optional, each an https link of at most 200 characters:
+
+* **Website**
+* **X profile**: a profile on x.com or twitter.com
+* **Telegram**: a link on t.me
 
 ### Developer Buy (Optional)
 
-Buy your own coin in the same transaction as the launch. The developer buy is **exempt from the early-buy tax**. Enter an amount in the pair asset; for an ERC-20 pair the confirmation adds an "Approve developer buy" step.
+Buy some of your own coin in the launch itself. The developer buy pays the curve fee and your creator tax but never the early-buy tax. If it would fill the whole curve, only what the curve needs is taken.
 
 ### Advanced
 
-* **Creator tax**: 0% to the maximum (10%) in 0.25% steps. Charged on curve trades and, for a Uniswap v4 graduation, on pool swaps afterwards; paid to you, or to holders if fee sharing is on. After a Monday Trade graduation the pool's 1% fee goes to DyorHQ, with no creator tax or fee share in it; the footer spells this out for the venue you picked.
-* **Share fees with holders**: on by default. When on, your share of curve fees, the creator tax and (after a Uniswap v4 graduation) pool fees are split pro-rata among holders instead of going to you.
+| Setting                                  | What it does                                                                                                                                                              |
+| ---------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Creator tax**                          | 0% to 10% in 0.25% steps. Charged on curve trades only, never after graduation.                                                                                           |
+| **Share fees with holders**              | On by default. The creator tax and the creator's share of the curve fee go to holders as rewards, so there are no creator fees to claim. Turn it off to keep them.         |
+| **Fee recipient (optional)**             | Another account to receive the coin's creator fees. Leave it empty to receive them yourself.                                                                              |
+| **Wallet exempt from the early-buy tax** | Add up to 32 addresses that pay no early-buy tax. You and the fee recipient you set here are always exempt.                                                                           |
 
-The creator's fee recipient is the launching wallet.
+More on these in [Creator Fees & Holder Rewards](fees-and-rewards.md).
 
-If the launchpad can't take a launch from your wallet right now, a notice at the top of the form says why (for example _"New launches are paused right now."_) and **Review** stays off, so nothing is signed.
+## The review
 
-## Review and launch
+Tap **Review**. Besides your coin and its settings, the review lists the launchpad's own terms, so you sign for exactly what you saw:
 
-Tap **Review**. The confirmation sheet, titled **Launch TICKER**, lists:
+| Row                              | On testnet today |
+| -------------------------------- | ---------------- |
+| **Graduation venue**             | Soroswap         |
+| **Launch fee**                   | 10 XLM           |
+| **Graduation grace**             | 1 hour           |
+| **Fallback after**               | 1 hour           |
+| **Refunds by DyorHQ after**      | 7 days           |
+| **Refunds by anyone after**      | 30 days          |
+| **Recipient takeover notice**    | 3 days           |
+| **Recipient takeover window**    | 3 days           |
+| **Pool fees collected every**    | 1 hour           |
 
-| Row              |                             |
-| ---------------- | --------------------------- |
-| Coin             | name ($TICKER)              |
-| Paired with      | pair asset                  |
-| Graduation       | threshold in the pair asset |
-| Graduation venue | Uniswap v4 or Monday Trade  |
-| Creator tax      | your setting                |
-| Fee sharing      | On / Off                    |
-| Launch fee       | 5 MON                       |
-| Developer buy    | amount, if set              |
+It also shows your **Creator tax**, **Fee sharing** (On or Off), the number of **Early-buy tax exemptions** and your **Developer buy**. What each waiting time means is in [Graduation](graduation.md).
 
-Tap **Launch TICKER**. The launch fee is paid in MON on top of any developer buy. Right before sending, the app reads the factory's current terms and embeds their hash in the transaction; if DyorHQ changed anything between your review and the transaction landing, it reverts rather than launching on different terms.
+Confirm, and your coin is live on the board.
 
-When it confirms, tap **View** to open your coin's page. "Launched $TICKER" appears in Recent Activity and in **My Launchpad → Activity**, and the coin is listed under **My Launchpad → Launches**.
-
-## Tips for creators
-
-* **Fee sharing is the community option.** It's on by default. Turn it off only if you want fees paid to your wallet, and say so in the description.
-* **Only your launching wallet (including its developer buy) is exempt from the early-buy tax.** Everyone else pays up to 98% in second 0: the early-buy tax is 98% minus the creator tax, because the curve fee, creator tax and early-buy tax together never exceed 99% of a buy.
-* **Square images look best**, as the form says.
-* **Nothing about the coin can be edited after launch**: name, ticker, image, links, pair, creator tax and fee mode are all permanent. The graduation venue changes only if a Monday Trade graduation gets stuck and the coin graduates into a locked Uniswap v4 pool instead, and the fee recipient can be handed to another address (see [Creator Fees & Holder Rewards](fees-and-rewards.md)).
-
-{% hint style="warning" %}
-Coins you launch are tradeable by anyone, on a public chain, immediately. You can't pause, delist or recall them.
+{% hint style="info" %}
+If the launchpad's terms changed after the screen showed them, nothing is signed and the app asks you to review the launch again.
 {% endhint %}
+
+## After launch
+
+* Your coin's settings can't be changed, except its fee recipient.
+* Your image and the transactions stay public. Deleting your DyorHQ account doesn't remove a coin you launched.
+* Track it under **My Launchpad → Coins You Launched**. See [My Launchpad](my-launchpad.md).
+
+## If you can't launch
+
+| Message                                                                      | Meaning                                              |
+| ---------------------------------------------------------------------------- | ---------------------------------------------------- |
+| _New launches are paused._                                                   | DyorHQ paused new launches for now. Existing coins keep trading. |
+| _New launches open soon._                                                    | The launchpad isn't live on this network yet.        |
+| _This version of DyorHQ can't launch on Stellar's new launchpad yet. Update DyorHQ._ | Update the app.                              |

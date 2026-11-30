@@ -1,92 +1,71 @@
 # 👤 Create Your Account
 
-DyorHQ has no "account" in the usual sense. What you create is a **wallet**, and the app is built around it. These ways in are live today:
+A DyorHQ account is a Stellar wallet. There are several ways to make or open one, and they differ in one thing that matters: where the wallet's key lives and how you get back in.
 
-| Method                                                                     | Best for                                  | Can sign transactions? | Where the key lives                                                                                                                                               |
-| -------------------------------------------------------------------------- | ----------------------------------------- | ---------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **Email & Password**                                                       | New users                                 | Yes                    | Recreated on your iPhone from your email + password (with a step on DyorHQ's server), then stored in the iPhone Keychain                                          |
-| **Continue with Apple / Continue with Google**                             | People who'd rather not manage a password | Yes                    | A Privy embedded wallet, secured by your Apple or Google sign-in. The same sign-in opens it on any device. DyorHQ never holds the key                             |
-| **Passkey** ("Create account with a passkey" / "I already have a passkey") | Face ID sign-in with no password          | Yes                    | Derived from your passkey every time you unlock it and never stored, on this device or on a server. iCloud Keychain keeps the passkey on your other Apple devices |
-| **Import a wallet**                                                        | People with an existing wallet            | Yes                    | Imported into the iPhone Keychain (this device only)                                                                                                              |
-| **Watch an address**                                                       | Following a wallet without controlling it | No                     | No key at all                                                                                                                                                     |
+## The ways in
 
-On the "Get started" screen, **Email & Password** is the card at the top. Apple, Google and the two passkey buttons sit under "or continue with", and **Import a wallet** and **Watch an address** sit under "more ways in".
+The first screen offers four buttons and a **More options** link.
 
-<figure><img src="../.gitbook/assets/device-mockup_1.5x_postspark_2026-09-23_12-30-28.png" alt=""><figcaption></figcaption></figure>
-
-## Email & Password
-
-Tap the **Email & Password** card. The screen has a **Sign Up / Log In** switch at the top.
-
-### How it works
-
-Your wallet is derived from your email and password. A very slow key-stretching function runs on your phone, and its result is combined with a value from DyorHQ's server to create the wallet's key. The server only receives one-way hashes, never your password or your key. This means:
-
-* The **same email and password always give the same wallet**, on any iPhone. DyorHQ's backend never holds the key: it links your verified email to your wallet address and supplies that server value, so logging in needs a connection to DyorHQ.
-* There is **no reset**. A different password produces a different wallet.
-* The wallet's security is exactly the strength of your password. Pick a long, unique one.
-
-### Sign Up
-
-1. Enter your **Email**, a **Password** and **Confirm password**.
-2. Watch the **Password strength** meter (Weak → Strong). The password must be:
-   * At least **12 characters**
-   * A mix of **any three** of: uppercase, lowercase, numbers, symbols
-   * Not a common password, not built on your email, no repeats or simple sequences ("aaaa", "1234"), and not built on words like "password", "dyorhq", "qwerty", "letmein", "monad", "crypto" or "wallet"
-3. Turn on **"I understand my password is the only way back to my wallet"**.
-4. Tap **Continue**. We email you a **6-digit code**.
-5. Enter the code on the **Verify your email** screen (it submits automatically on the sixth digit). Use **Send a new code** if it didn't arrive, or **Change details** to go back.
-
-Once verified, your wallet is created and you're signed in. The code proves the email is yours, so nobody can register a wallet against an email they don't own.
-
-### Log In
-
-Switch to **Log In**, enter the same email and password, tap **Log In**. Usually no code is needed: your wallet is recreated on this iPhone and, if it matches a verified sign-up, you're in. If the app asks you to verify your email, tap **Verify Email** and enter the 6-digit code we email you; you're logged in right after. Signed up before September 24, 2026? Tap **Check for an Older Account** when it appears. The app then has you choose a new password and enter an emailed code; your account moves to the new wallet that password creates, and your earlier wallet stays at its address. If the earlier wallet still holds funds, the app first has you log in to it and send them to a wallet you control.
-
-If you see "We couldn't find a verified account for that email and password", either the password is different (which means a different wallet) or that email never completed sign-up.
-
-### Forgot password?
-
-Tap **Forgot password?** on the Log In screen, enter your email and a **new** password, then confirm the emailed code.
-
-{% hint style="danger" %}
-**Resetting your password creates a new, empty wallet.** Your email is re-linked to the new wallet, but the old wallet's funds still need the old password. If you had funds, keep trying to recall the old password, or use the old wallet's exported key if you saved one.
-{% endhint %}
+| Way in                      | Where the key lives                                                                                           | Getting back in on a new iPhone                                  |
+| --------------------------- | ------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------- |
+| **Continue with Apple**     | A Privy wallet on Stellar, secured by your Apple sign-in. DyorHQ never holds your keys.                       | Continue with the same Apple account                             |
+| **Continue with Google**    | A Privy wallet on Stellar, secured by your Google sign-in. DyorHQ never holds your keys.                      | Continue with the same Google account                            |
+| **Continue with email**     | A Privy wallet on Stellar, secured by a 6-digit code sent to your email. No password.                         | Continue with the same email                                     |
+| **Continue with a passkey** | Derived from your passkey each time it signs. It is never stored, on your iPhone or on a server.              | Use the same passkey. Your 24-word backup is in Profile          |
+| **Import a wallet**         | In your iPhone's Keychain. DyorHQ never sees it.                                                              | Import your recovery phrase or secret key again                  |
+| **Watch an address**        | No key. View only.                                                                                            | Enter the address again                                          |
 
 ## Apple or Google
 
-Tap **Continue with Apple** or **Continue with Google** and finish the sign-in in the sheet that opens. Your wallet is a Privy embedded wallet secured by that sign-in, and the same sign-in opens it on any device. Key export isn't available for these wallets; see [Export, Sign Out & Delete Account](../wallet/export-sign-out-delete.md).
+Tap **Continue with Apple** or **Continue with Google** and finish the sign-in sheet. The same sign-in opens the same wallet on any device.
+
+## Email
+
+1. Tap **Continue with email** and enter your address.
+2. Tap **Send code**. A 6-digit code arrives by email.
+3. Enter the code. A new code can be sent after a short wait, and **Use a different email** takes you back.
+
+There is no password to make or remember.
+
+{% hint style="info" %}
+If your account was made with an email **and a password** in an earlier version of DyorHQ, it won't open here. Use **More options → Email and password** instead.
+{% endhint %}
 
 ## Passkey
 
-* **Create account with a passkey** creates a new wallet from a new passkey, confirmed with Face ID. There's no password to remember.
-* **I already have a passkey** signs in with a DyorHQ passkey you made before, whether it's on this iPhone, in iCloud Keychain or on another device.
+Tap **Continue with a passkey**. DyorHQ uses your DyorHQ passkey on this iPhone, or makes a new one if you have none. You confirm with Face ID or Touch ID.
 
-The wallet is derived from your passkey every time you unlock it and is never stored. The same passkey gives the same wallet on any device. To keep a backup that works without the passkey, export its 24-word recovery phrase (Profile → Manage Wallets → **Export Recovery Phrase**).
+* Your wallet's key comes from your passkey each time it is needed. It isn't stored anywhere.
+* The same passkey gives the same wallet on any device.
+* Your passkey also derives a **24-word recovery phrase**. You can show it under Profile → **Manage Wallets** → **Export Recovery Phrase**. It restores the same Stellar wallet in DyorHQ (through Import a wallet) or in another Stellar wallet, without the passkey.
+* Keep your passkey in Apple's Passwords app. Some other passkey providers lack a feature DyorHQ needs, and the app tells you if yours can't be used.
 
-## Import a wallet
+If you close the passkey sheet, the app offers **Create a new account** or **Use a passkey from another device**.
 
-Tap **Import a wallet** (or, when watching an address, Profile → Manage Wallets → **Import an Existing Wallet**).
+## More options
 
-1. Pick **Recovery Phrase** or **Private Key** at the top.
-2. Paste or type it. Use **Paste** to read from the clipboard and **Reveal / Hide** to check what you typed.
-   * Recovery phrase: 12 or 24 words (15, 18 and 21-word phrases are also accepted), separated by spaces. DyorHQ derives the first account on the standard Ethereum path, the same one MetaMask, Rabby and OKX use.
-   * Private key: 64 hex characters, with or without the `0x` prefix.
-3. When the input is valid, a **Wallet found** row shows the address. Check it's the one you expect.
-4. Tap **Import Wallet**.
+### Use what you already have
 
-The key is stored only on this iPhone, in the Keychain, and never synced to iCloud or sent anywhere. DyorHQ cannot recover it, so keep your original backup. After import the app clears your clipboard if it still holds the secret.
+* **Recovery phrase or secret key.** Opens **Import a wallet**. Enter a recovery phrase of 12, 15, 18, 21 or 24 words, or a Stellar secret key (it starts with S and has 56 characters). A **Wallet found** card shows the address it opens: check that it is the address you expect, then tap **Import**. The key is kept in your iPhone's Keychain. If DyorHQ goes to the background while you type, the field is cleared.
+* **I already have a passkey.** Signs in with the passkey you made before.
+* **Email and password.** Only for accounts made with an email and a password in an earlier version of DyorHQ. Your password unlocks the account, and DyorHQ can't recover it. A password reset makes a new, empty wallet: the old wallet still needs the old password.
 
-## Watch an address
+### Without signing in
 
-Tap **Watch an address**, paste any 42-character Monad address (starting with `0x`), and tap **Watch**.
+* **Watch an address.** Enter a Stellar account address (it starts with G). You see its balances and activity. Nothing can be sent from it, and there is nothing to set up.
 
-You'll see balances, positions, launches and Moments for that address. Nothing can be signed: Send is disabled, every trade button says "Sign in to trade", and there's no key to export. An eye icon in the header reminds you you're watching. To leave, go to Profile → **Stop Watching**.
-
-## Switching wallets
-
-Only one wallet is active at a time. Signing in with a new method replaces the previous one (Profile → **Sign Out** first, or **Forget This Device** for a passkey account). See [Export, Sign Out & Delete Account](../wallet/export-sign-out-delete.md) for what sign-out does to each wallet type before you switch.
-
-{% hint style="warning" %}
-For **Email & Password** and **imported** wallets, signing out deletes the key from this iPhone. You'll need your password or your backup phrase/key to get back in.
+{% hint style="danger" %}
+Never type a secret key or recovery phrase into an address field, and never share one with anyone. DyorHQ support will never ask for it. If you paste a secret key into the Watch field by mistake, the app clears the field, but the key may still be on your clipboard.
 {% endhint %}
+
+## Account setup
+
+After you sign in, DyorHQ creates your account on the Stellar network and enables USDC for it. You sign once, and DyorHQ pays the network fee. See [Quickstart](quickstart.md).
+
+If setup is interrupted, nothing was spent. **Try again** picks up where it stopped. If you sign out during setup, sign in again the same way to finish it.
+
+## Returning accounts
+
+An account that is already set up goes straight to Home when you sign in. DyorHQ decides this from the Stellar ledger, so it works on a new iPhone too.
+
+Next: [Fund Your Wallet](fund-your-wallet.md) and [Self-Custody & Security](../platform/self-custody-and-security.md).

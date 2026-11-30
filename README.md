@@ -1,43 +1,46 @@
 ---
 description: >-
-  Monad in your pocket. Launch memecoins. Swap Monad tokens. Trade RWAs. Go long
-  or short with perps. Keep your favorite moments onchain.
+  Your all-in-one crypto app on Stellar. Swap at the best price, earn on what
+  you hold, launch coins and pay many addresses at once.
 ---
 
 # 👋 Welcome to DyorHQ
 
-<figure><img src=".gitbook/assets/device-mockup_1.5x_postspark_2026-09-23_12-00-13.png" alt=""><figcaption></figcaption></figure>
+<figure><img src=".gitbook/assets/00-home.png" alt="DyorHQ Home on Stellar testnet: balance card, the Deposit, Withdraw, Transfer and Disperse buttons, Allocation, Top Tokens and the Home, Swap, Earn and Launch tabs"><figcaption></figcaption></figure>
 
 ## What DyorHQ is
 
-DyorHQ is a self-custodial app where you can launch memecoins, bridge assets and swap any token on Monad, trade RWAs and perps, and keep your favorite moments onchain."
+DyorHQ is a self-custodial iPhone app on Stellar. From one account you swap tokens, earn interest, launch coins and pay many addresses in one go. Your keys stay with you, and every transaction is signed on your iPhone.
 
-One account, five products:
+{% hint style="info" %}
+**DyorHQ runs on the Stellar testnet today.** Test assets have no value, and Stellar resets its testnet from time to time. Everything in these docs describes the app as it works on testnet.
+{% endhint %}
 
-| Product        | What you do                                                                                                                                                                             | Powered by                  |
-| -------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------- |
-| 🔁 **Spot**    | Swap Monad tokens. Every swap is quoted on Kuru Flow, Uniswap (v3 and v4) and Monday Trade at the same time and you get the best price.                                                 | Kuru, Uniswap, Monday Trade |
-| 📈 **Perps**   | Trade BTC, MON, ETH, SOL, HYPE, ZEC, LIT, VVV, TAO and PUMP perpetuals with isolated margin and leverage up to each market's cap, on a fully on-chain order book, from your own wallet. | Perpl Trade                 |
-| 🔥 **Launch**  | Fair-launch a memecoin on a bonding curve, paired with MON, USDC, AUSD or a tokenized T-bill stock (aBIL). Liquidity is locked forever at graduation.                                   | DyorHQ Launchpad contracts  |
-| 📸 **Moments** | Publish a photo or video as an NFT on Monad. People collect it for USDC. If enough is collected, it graduates into a tradable coin with a locked liquidity pool.                        | DyorHQ Moments contracts    |
-| 🌁 **Bridge**  | Bridge Assets from supported chains to Monad easily                                                                                                                                     | Aurora Intents              |
+One account, four products:
 
-Plus everything a wallet needs: a Home overview, a Portfolio with volume, fees and P\&L across every product, send and receive, a cross-chain bridge into Monad, notifications and price alerts, and a crypto news feed.
+| Product         | What you do                                                                                                                                           | Powered by                      |
+| --------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------- |
+| 🔁 **Swap**     | Swap Stellar tokens. Every swap is quoted on Soroswap, Aquarius and the Stellar DEX at the same time, and goes through the venue with the best price. | Soroswap, Aquarius, Stellar DEX |
+| 🌱 **Earn**     | Lend XLM or USDC on Blend and earn interest. Withdraw whenever the pool has liquidity. On testnet the USDC market uses Blend's own test USDC.          | Blend                           |
+| 🔥 **Launch**   | Fair-launch a coin on a bonding curve, paired with XLM or USDC. At graduation its liquidity moves to a Soroswap pool and is locked forever.           | DyorHQ Launchpad contracts      |
+| 💸 **Disperse** | Pay up to 100 addresses in one confirmation: type them in, paste a list or import a CSV file.                                                         | DyorHQ Disperse contract        |
+
+Plus everything a wallet needs: a Home overview, a Portfolio with your volume and fees, send and receive, a public profile with your own @handle, and an in-app notification center.
 
 ## The DyorHQ edge
 
-* **Self-custodial by design.** DyorHQ never holds your keys: they're kept in your iPhone's Keychain (Email & Password, imported wallets), derived from your passkey, or held by Privy for Apple and Google sign-in. Support can never reach your keys or your funds.
-* **Best-price routing.** Three venues compete on every swap. You see all three quotes and pick, or let DyorHQ preselect the best.
-* **No DyorHQ fee on swaps.** You pay only the venue's own pool fee and Monad gas.
-* **Real yield for creators.** Launchpad creators earn a share of trading fees (or route it to holders). Moment creators earn 20% of every collect and 0.2% of every trade after graduation.
-* **Everything on Monad.** Fast, cheap blocks (\~0.4 s) and low gas paid in MON.
+* **Self-custodial by design.** DyorHQ never holds your keys. A passkey account's key is derived from your passkey each time it signs, an imported wallet's key stays in your iPhone's Keychain, and Apple, Google and email sign-ins use a Privy wallet secured by your sign-in, whose key is held by Privy, not DyorHQ.
+* **An account in seconds.** Sign in with Apple, Google, an email code or a passkey. DyorHQ pays for your account's setup, so you need no XLM to start.
+* **Best-price routing.** Three venues are quoted on every swap, and the best one is used.
+* **You sign what you see.** Every action opens a review first. Your phone checks each transaction against that review before it signs, and refuses anything else.
+* **Locked liquidity.** When a launch graduates, its liquidity is locked in a pool forever. Nobody can withdraw it, DyorHQ included.
 
 ## Where to start
 
-1. [Quickstart (Onboarding)](getting-started/quickstart.md): from the waitlist to your first swap.
-2. [Create Your Account](getting-started/create-your-account.md): sign in with Email & Password, Apple, Google or a passkey, import a wallet, or watch an address.
-3. [Fund Your Wallet](getting-started/fund-your-wallet.md): what you need (MON for gas, USDC or AUSD to trade).
+1. [Quickstart (Onboarding)](getting-started/quickstart.md): from sign-in to your first swap.
+2. [Create Your Account](getting-started/create-your-account.md): sign in with Apple, Google, email or a passkey, import a wallet, or watch an address.
+3. [Fund Your Wallet](getting-started/fund-your-wallet.md): get free test XLM, or send test assets to your address.
 
 {% hint style="warning" %}
-DyorHQ is in early access. Contracts are live on Monad mainnet and real funds are involved. Read the [Risk Disclosures](resources/risk-disclosures.md) before you trade, launch or collect.
+DyorHQ is in early access. Read the [Risk Disclosures](resources/risk-disclosures.md) before you trade, lend or launch.
 {% endhint %}

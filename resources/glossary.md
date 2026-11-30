@@ -1,85 +1,105 @@
 # 📖 Glossary
 
-**aBIL** — Anchored's tokenized SPDR 1-3M T-Bill "aStock" on Monad. A transferable ERC-20 with liquidity on Monday Trade. One of the Launchpad's pair assets.
+**Account address.** A Stellar account's public address. It starts with **G** and is safe to share.
 
-**AUSD** — The stablecoin Perpl uses as collateral. Also a Launchpad pair asset.
+**APY.** Annual percentage yield: the yearly rate a market pays or charges. On Earn, **Supply APY** is what lenders earn and **Borrow APY** is what borrowers pay. Both move with demand.
 
-**Bonding curve** — The pricing mechanism a Launchpad coin trades on before graduation. Price rises as the curve fills and falls as it empties.
+**Aquarius.** A Stellar exchange, and one of the three venues DyorHQ quotes for every swap.
 
-**Buyback-and-LP** — Moments mechanism where 0.5% of the USDC side of every trade buys the coin and adds it, paired with USDC, to the locked pool so depth grows with volume.
+**Blend test USDC.** A test token that only Blend's testnet pool uses. It carries the **Blend test** badge and isn't Circle's USDC.
 
-**Collect** — Paying the collect price in USDC for one or more editions of a Moment.
+**Blend.** The lending protocol behind Earn. You supply an asset to a Blend pool and earn interest from its borrowers.
 
-**Collect window** — The 1–30 day period during which a Moment can be collected. Ends early at graduation.
+**Bonding curve.** The pricing rule a launch coin trades on before graduation. Each buy raises the price and each sell lowers it.
 
-**Creator tax** — An optional 0–10% fee a Launchpad creator sets on curve trades (and Uniswap v4 pool swaps), paid to the creator or shared with holders.
+**Burn.** Destroying tokens for good, which lowers the supply.
 
-**Curve fee** — The 1% fee on every Launchpad curve trade.
+**Classic asset and token.** Stellar has two kinds. A *classic asset* is named by its code and its issuer's G… address and needs to be enabled before you can hold it. A *token* is a contract with a C… address, such as a launch coin.
 
-**Developer buy** — A creator's own purchase made in the same transaction as the launch. The creator's wallet is always exempt from the early-buy tax.
+**Contract address.** The address of a smart contract on Stellar, such as a launch coin. It starts with **C**.
 
-**DyorHQ Social** — Your handle, display name, bio and photo, attached to your wallet.
+**Creator tax.** An optional fee of 0% to 10% that a coin's creator sets at launch. It applies to curve trades only and stops at graduation.
 
-**Early-buy tax (snipe tax)** — The 98% / 25% / 3% / 0.3% tax on Launchpad buys in seconds 0–3 after launch.
+**Curve fee.** The 1% fee on every curve trade, split between DyorHQ and the creator or holders.
 
-**Edition** — One numbered NFT of a Moment (#1, #2, …). Editions are ERC-721 tokens that show on OpenSea.
+**Developer buy.** An optional first buy of a coin by its creator, made in the launch itself.
 
-**Entitlement** — The coins a collector is owed if a Moment graduates, recorded for the collecting wallet.
+**Disperse.** DyorHQ's feature for paying many addresses in one confirmation, and the contract that makes the transfers.
 
-**Expire** — Winding down a Moment whose window closed below the threshold. No coin is created; the reserve splits 70% creator / 30% treasury.
+**Early-buy tax.** A tax on buys in the first 20 seconds after a launch: 98%, then 25%, 3% and 0.3% in 5-second steps. It discourages sniping.
 
-**FDV (fully diluted valuation)** — Price × total supply. Moments graduate at a $2,000 FDV; Launchpad coins at about 10× their launch valuation.
+**Enable (trustline).** A Stellar account must enable an asset before it can hold it. Stellar calls this a trustline. Each one holds 0.5 XLM, returned when you remove it.
 
-**Fee sharing** — Launchpad mode where the creator's fee share goes pro-rata to holders instead of the creator.
+**Fee recipient.** The account that receives a coin's creator fees. The creator, unless they set another.
 
-**Graduation** — The moment a Launchpad coin or a Moment coin leaves its curve or collect phase and gets a locked liquidity pool.
+**Fee sharing.** A launch setting, on by default, that sends the creator's side of the fees to the coin's holders as rewards.
 
-**Graduation pending** — A Launchpad coin whose curve is full, or a Moment whose reserve reached its threshold, but whose pool hasn't been created yet. Nothing trades until it graduates; anyone can retry it.
+**Friendbot.** Stellar's testnet faucet. It gives each address 10,000 free test XLM, once.
 
-**Hook** — A Uniswap v4 contract attached to a pool. DyorHQ's hooks charge the Launchpad pool fee and the Moments 1% fee.
+**Graduation.** The moment a launch coin leaves its curve: its raised funds seed a Soroswap pool whose liquidity is locked forever.
 
-**Isolated margin** — Each perps position has its own margin; a loss on one can't drain another. Perpl only offers this.
+**Handle.** Your public @name on DyorHQ, shown with your photo beside your launches and trades.
 
-**Kuru Flow** — A swap aggregator on Monad that routes across Kuru order books and pools.
+**Holder rewards.** The share of a coin's fees paid to its holders when fee sharing is on.
 
-**Launch fee** — 5 MON, paid when launching a coin.
+**Issuer.** The account that issues a classic Stellar asset. An asset is identified by its code *and* its issuer, so two assets can share a code.
 
-**Locker** — A contract that owns a liquidity position and has no function to withdraw it. The Launchpad locker also holds the 10% of supply that never enters the pool.
+**Ledger.** One step of the Stellar network, closed every few seconds. Transactions settle when their ledger closes.
 
-**MON** — Monad's native token. Pays gas on every transaction.
+**Liquidity pool.** Funds held by an exchange contract so that people can trade against them. A *thin* pool holds little, so trades move its price more.
 
-**Monday Trade** — A Monad DEX with concentrated-liquidity spot pools. One of the three swap venues and an optional Launchpad graduation venue.
+**Locked liquidity.** A graduated coin's pool position, held by a contract with no way to withdraw it.
 
-**One-Click Trading** — A device-generated trading key authorised by your wallet that lets Perpl's keeper forward your orders. Required for TP/SL and trade history.
+**Locked XLM.** The part of your XLM that Stellar's minimum balance keeps in your account. It can't be spent while it applies.
 
-**Pair asset** — The asset a Launchpad coin is priced in and raises: MON, USDC, AUSD or aBIL.
+**Memo.** A short note attached to a Stellar payment. Exchanges use it to know whose account to credit.
 
-**Past cohort** — A Moment published on an earlier DyorHQ Moments contract release. Claim-only in the app: holders claim vested coins and creators withdraw their own proceeds and pool fees; collecting and trading are closed.
+**Minimum balance.** The XLM Stellar keeps in every account: 1 XLM for the account and 0.5 XLM for each enabled asset.
 
-**Permit2** — Uniswap's shared approval contract. Used for Uniswap v4 swaps: the app approves exactly the swap's input to Permit2 and gives the Universal Router a short-lived allowance for that amount.
+**Minimum received.** The least a swap may bring you, set by your slippage. Below it, the swap fails.
 
-**Perpl** — The fully on-chain perpetuals order book on Monad that powers the Perps tab.
+**Network fee.** What the Stellar network charges for a transaction, paid in XLM.
 
-**Post-only** — A limit order that must add liquidity; it's rejected rather than crossing the book.
+**Pair asset.** The asset a launch coin is priced in and raises on its curve: XLM or USDC.
 
-**Price impact** — How much your own trade moves a venue's price.
+**Passkey.** A sign-in kept by your device and unlocked with Face ID or Touch ID. A DyorHQ passkey account's wallet key is derived from it.
 
-**Reduce-only** — An order that can only shrink an existing position.
+**Price impact.** How much your own trade moves a pool's price.
 
-**Refund mode** — A Launchpad state the owner can trigger after 7 days of failed graduations: buys close, sells are fee-free.
+**Privy.** The provider of the wallets behind Apple, Google and email sign-in.
 
-**Reserve** — 75% of every Moment collect, held until graduation seeds the pool (or expiry splits it).
+**Recovery phrase.** The words that restore a wallet: 12 to 24 for an imported wallet, 24 for a passkey account's backup. Whoever has them controls the funds.
 
-**Retired launchpad** — A previous DyorHQ launchpad release. Its coins keep their pages in the app; those still on a curve can be sold but not bought, and graduated ones trade on Swap.
+**Refund mode.** The state of a launch whose graduation didn't happen in time. Every holder can give coins back for the same fixed amount per coin, with no fees.
 
-**Slippage tolerance** — The maximum the price may move against you before a swap or market order cancels.
+**Review.** The sheet that shows what an action will do before you confirm it. Your phone signs only what the review showed.
 
-**Terms hash** — A fingerprint of the terms you reviewed, carried by a launch or a Moment publish. The contract refuses the transaction if its terms changed in the meantime.
+**Secret key.** The key that controls a Stellar account. It starts with **S**. Never share it.
 
-**Threshold** — The amount a curve or reserve must raise to graduate.
+**Self-custodial.** DyorHQ never holds your keys or funds. Depending on how you sign in, your key is derived from your passkey, kept on your iPhone, or held by Privy for your sign-in.
 
-**Vesting** — The schedule on which graduated Moment coins unlock: collectors 60/20/20 over two months, creators 20% then 16% a month over five.
+**Slippage.** How far the price may move between your quote and settlement before the swap fails instead of filling worse.
 
-**Watch-only** — Following an address without its key. Read everything, sign nothing.
+**Sniping.** Buying a coin with a bot in the first instants after launch, ahead of everyone else. The early-buy tax exists to make it unprofitable.
 
-**WMON** — Wrapped MON, the ERC-20 form of MON. Swap wraps and unwraps 1:1.
+**Soroswap.** A Stellar exchange. One of DyorHQ's swap venues, and the pool a launch graduates into.
+
+**Spot.** The app's word for the tokens in your wallet and for swapping them. The side menu's Spot row opens the Swap tab, and Transfer moves funds between Spot and Earn.
+
+**Stellar DEX.** The exchange built into the Stellar network. One of DyorHQ's swap venues.
+
+**StellarExpert.** The block explorer the app links to for addresses, contracts and transactions.
+
+**Testnet.** Stellar's test network. Its assets have no value, and Stellar resets it from time to time.
+
+**Unverified.** The badge on an asset or token DyorHQ doesn't list.
+
+**USDC.** A dollar stablecoin issued by Circle. On testnet, Circle's test USDC.
+
+**Utilization.** How much of what was lent to a market is borrowed out. High utilization means higher rates and less free to withdraw.
+
+**Venue.** An exchange a swap can go through: Soroswap, Aquarius or the Stellar DEX.
+
+**Watched address.** An address you follow without signing in. View only: nothing can be sent from it.
+
+**XLM.** Stellar Lumens, the Stellar network's native asset. It pays network fees.

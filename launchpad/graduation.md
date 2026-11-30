@@ -1,47 +1,49 @@
 # 🎓 Graduation
 
-Graduation is the moment a coin leaves its bonding curve and becomes a normal token with a permanently locked liquidity pool.
+Graduation moves a coin from its bonding curve into a **Soroswap** pool whose liquidity is locked forever.
 
-## When it happens
+## The normal path
 
-The curve tracks how much of the pair asset it has raised (net of fees). When a buy pushes that amount to the pair's threshold, the curve is complete and graduation runs **in the same transaction**. The final buy is clamped to exactly what the curve needs; any excess is refunded to the buyer.
+1. **The curve fills.** A buy brings the raised amount to the threshold. The coin's phase becomes **Graduating**, and curve trading stops.
+2. **The coin graduates.** DyorHQ graduates it within a few minutes. You don't have to wait: anyone can tap **Graduate** on the coin's page and pay only the network fee.
+3. **The pool opens.** The raised funds and the matching coins seed the pool at the curve's final price. The liquidity position is locked forever. The leftover supply, about 10%, is burned.
+4. **It trades in Swap.** The coin's page reads _"The curve's liquidity is locked forever in a Soroswap pool. Trades now route through Swap."_
 
-| Pair asset | Threshold                                                            |
-| ---------- | -------------------------------------------------------------------- |
-| MON        | $4,324.56 worth of MON at the price when the launchpad was deployed  |
-| USDC       | 4,324.56 USDC                                                        |
-| AUSD       | 4,324.56 AUSD                                                        |
-| aBIL       | $4,324.56 worth of aBIL at the price when the launchpad was deployed |
+The review for **Graduate** shows **Who pays**: _You (network fee only)_.
 
-The MON and aBIL thresholds were set from those assets' prices when the launchpad was deployed, and each coin keeps the threshold it launched with. The coin page shows it ("Graduates at X \<PAIR> raised").
+## After graduation
 
-## What happens at graduation
+* The creator tax stops. No creator tax is charged on pool trades.
+* The Soroswap pool charges its 0.3% fee like any pool. What DyorHQ's locked liquidity earns is collected hourly, in both the pair asset and the coin, and split 50% DyorHQ and 50% the creator or holders. See [Creator Fees & Holder Rewards](fees-and-rewards.md).
+* The price chart continues from the pool's trades.
 
-1. The raised pair asset and the coins the curve never sold are swept out of the curve. Only the coins the final price implies (about 21.6% of supply) go into the pool; the rest (10% of supply) is held in the locker outside the pool.
-2. A pool is created at the **curve's final price** so there's no jump between the last curve trade and the first pool trade:
-   * **Uniswap v4**: a full-range position in the canonical Uniswap v4 PoolManager on Monad, with the DyorHQ hook attached (that's what charges the 1% pool fee and creator tax). Locked in the DyorHQ **LaunchLocker**.
-   * **Monday Trade**: a full-range position in a Monday spot pool at the 1% fee tier. Native-MON coins pair with WMON on Monday. Locked in the DyorHQ **Monday fee vault**.
-3. The position is locked. **Neither locker has a function that removes liquidity**, not for the creator, not for DyorHQ. Only earned fees can ever leave.
-4. The coin's page switches to **Graduated**, shows a **Pool fee** row (1% on either venue; on Uniswap v4 the DyorHQ hook charges it, because the pool's own LP fee is 0%) and a **Swap TICKER on \<VENUE>** button that opens the Swap screen with the pair preselected. On Uniswap v4 it also shows fees **Waiting for a sweep**, when there are any.
+## If graduation is delayed
 
-## If graduation gets stuck
+Graduation can fail. The launchpad has a fixed sequence for that, and every step can be taken by anyone, so a coin never depends on DyorHQ alone. The waiting times below are the launchpad's terms on testnet today; a coin keeps the ones it was launched with, and its page shows the exact dates.
 
-If the pool can't be created in the buy that fills the curve, the curve stays full and the coin shows **Graduation pending**. Nothing trades until it graduates: the curve takes no more buys or sells, and there's no pool yet. The coin's page shows **Stuck since** and a **Retry Graduation** button; anyone can retry and pays only the gas.
+| Step                          | When                                             | What happens                                                                                                                        |
+| ----------------------------- | ------------------------------------------------ | ----------------------------------------------------------------------------------------------------------------------------------- |
+| **Retry Graduation**          | Any time after a failed attempt                  | Anyone can retry and pay only the network fee. The page shows the **Reason** the last attempt failed. A failed attempt records the delay by itself, at once. |
+| **Mark as Delayed**           | 1 hour after the curve filled without graduating | If no attempt was made at all, anyone can record the delay. It counts from 1 hour after the curve filled, whenever it is recorded. The phase becomes **Graduation delayed**. |
+| **Graduate on the fallback venue** | 1 hour after the delay                      | If the coin's own venue keeps failing, anyone can graduate it on its fallback venue. The page shows **Fallback on**.                |
+| **Open Refunds** (DyorHQ)     | 7 days after the delay                           | DyorHQ can switch the launch to refunds. The page shows **Refunds by DyorHQ from**.                                                 |
+| **Open Refunds** (anyone)     | 30 days after the delay                          | Anyone can. The page shows **Refunds by anyone from**.                                                                              |
 
-For a coin that graduates on Monday Trade, DyorHQ's keepers finish the graduation (on the current launchpad, and on previous ones that support it): they retry it on Monday Trade and, if Monday Trade still refuses it, graduate the coin into a locked Uniswap v4 pool instead. On the current launchpad the page shows when this **Uniswap v4 fallback** opens: as soon as the coin is stuck, or, for an aBIL coin, a day later unless DyorHQ allows it sooner. On previous launchpads, an aBIL coin moves to Uniswap v4 only once DyorHQ allows it. The app itself only offers **Retry Graduation**.
+"The delay" is the moment a graduation attempt failed, or 1 hour after the curve filled if nobody tried. On testnet every coin graduates on Soroswap, and its fallback venue is Soroswap too, so the fallback step is a further retry.
 
-If a graduation is still stuck after 7 days, DyorHQ can put the coin into refund mode: holders sell back into the curve at its price with no fees, and nothing can be bought.
+## Refund mode
 
+If graduation didn't happen in time, the curve's funds are shared out among holders.
 
+* Every holder can give coins back for the **same fixed amount** of the pair asset per coin, whatever the order. Nobody gains by going first.
+* There are **no fees** and **no deadline**.
+* Each coin you give back is burned.
+* The refund shares out what the curve holds. Fees already paid on trades aren't returned, so a refund can be less than you paid.
 
-## Choosing the venue
+On the coin's page, the ticket becomes **Refund TICKER**. From Home or search, a coin in refund mode shows **Refund TICKER on its Launch page**.
 
-<figure><img src="../.gitbook/assets/device-mockup_1.5x_postspark_2026-09-27_16-01-39.png" alt=""><figcaption></figcaption></figure>
+Creator fees already earned stay claimable.
 
-The creator picks **Uniswap v4** or **Monday Trade** at launch. aBIL-paired coins can only graduate on Monday Trade (that's where aBIL has liquidity), unless a stuck graduation moves them to Uniswap v4 (see above).
+## What graduation doesn't guarantee
 
-## Trading after graduation
-
-Graduated coins trade through **Swap**. Uniswap v4 quotes include graduated Launchpad pools automatically (the route text is tagged "launchpad"); Monday-graduated coins are quoted by the Monday Trade venue. The pool fee is 1% via the DyorHQ hook on Uniswap v4, or Monday's 1% tier on Monday Trade. See [Creator Fees & Holder Rewards](fees-and-rewards.md) for where those fees go.
-
-The Launchpad page still tracks a graduated coin's price (read live from its Uniswap v4 or Monday Trade pool, or the curve's final price if the pool can't be read) and market cap, and lists it under **Graduated**.
+Most coins never fill their curve. A coin that doesn't simply stays on its curve, where it can still be bought and sold. And a graduated coin can still go to zero: locked liquidity means the pool can't be pulled, not that the price holds. See [Risk Disclosures](../resources/risk-disclosures.md).

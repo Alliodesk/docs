@@ -2,54 +2,70 @@
 
 ## Home
 
-The Home tab is your overview. It refreshes every 30 seconds and on pull-to-refresh.
+The Home tab is your overview: what you hold, quick ways to move it, and Stellar's markets. Pull down to refresh.
 
-<figure><img src="../.gitbook/assets/device-mockup_1.5x_postspark_2026-09-28_09-08-20.png" alt=""><figcaption></figcaption></figure>
+### Balance card
 
-### Hero card
+* Your total value in dollars.
+* **Avail. Balance** (what's in your wallet) and **In Use** (what's supplied on Earn).
+* **Total Volume** with a period picker.
+* The split between your categories.
 
-* **Total value** in USD = Spot + Perps + Launch + Moments.
-* **24h change** in USD and %, weighted across your priced holdings.
-* **Total Volume** with a period picker (24h / 7 days / 30 days / All). Tap it to open Portfolio.
-* **Avail. Balance** (spot) and **In Use** (Perpl equity).
-* The **Spot / Perps / Launch / Moments** split.
+On testnet the card notes: _"Dollar values use mainnet market prices. Testnet assets have no value."_
 
 ### Quick actions
 
-| Button       | Opens                                                          |
-| ------------ | -------------------------------------------------------------- |
-| **Bridge**   | Cross-chain bridge to and from Monad (see [Bridge](bridge.md)) |
-| **Deposit**  | Your Receive sheet (QR + address)                              |
-| **Withdraw** | The Send sheet                                                 |
-| **Transfer** | Spot ↔ Perps collateral transfer                               |
+| Button       | Opens                                                                                             |
+| ------------ | ------------------------------------------------------------------------------------------------- |
+| **Deposit**  | Your Receive sheet: QR code and address. See [Send, Receive & Transfer](send-receive-transfer.md). |
+| **Withdraw** | The Send sheet                                                                                    |
+| **Transfer** | Move an asset between your wallet (Spot) and Earn                                                 |
+| **Disperse** | [Pay many addresses](../disperse/pay-many-addresses.md) in one confirmation                       |
+
+### The add-funds card
+
+Until your account is funded, Home shows a card that walks you through it: **Add funds to start trading**, with your address and, on testnet, **Fund with Friendbot** for 10,000 free test XLM, once per address. Once funds arrive it suggests your first trade.
 
 ### Allocation
 
-A donut of Spot / Perps / Launchpad / Moments with percentages. Shown once you hold anything.
+A breakdown of your holdings by category, shown once you hold anything.
 
 ### Top Tokens
 
-Six tokens per tab: **Popular** (the curated list), **Hot** (largest absolute 24h move), **Gainers**, **Losers**. Tap one for its detail page: price, 24h chart, your balance and value, contract, decimals, **Swap SYM** and **View on Monadscan**. On a token's detail page (it also opens from search and from your Spot holdings), a Launchpad coin still on its bonding curve gets a button to its Launch page instead of Swap (**Trade SYM on its Launch page**, or **Sell SYM on its Launch page** when it can only be sold), and a past-cohort Moment coin shows "Past cohort · trading closed".
+Tabs for **Popular**, **Hot**, **Gainers** and **Losers**. Popular puts listed assets first, then DyorHQ launch coins by trading volume; the other tabs sort by 24-hour price move. Tap one for its page: price, chart, your balance, and the actions that apply.
 
 ### My Holdings
 
-Tabs **Spot / Perps / Launch / Moments**. Spot rows show amount, value, price and 24h change; Perps rows show side, leverage, size, entry price and unrealized P\&L; Launch rows show progress or phase; Moments rows show editions, coins and state. Tokens you hold that aren't on the curated list are discovered on-chain and added automatically; the ones you didn't pick or swap into in Swap are marked **Unverified**. See [Adding Any Monad Token](../spot/adding-tokens.md).
+| Tab        | Shows                                                                                         |
+| ---------- | --------------------------------------------------------------------------------------------- |
+| **Spot**   | The tokens in your wallet, with their value.                                                  |
+| **Earn**   | Your Blend positions: the amount supplied, its APY and what it has earned.                    |
+| **Launch** | The launch coins you hold.                                                                    |
+
+Tokens you hold that DyorHQ doesn't list are marked **Unverified**. See [Adding Any Stellar Token](../spot/adding-tokens.md).
 
 ## Portfolio
 
-**Where:** side menu → Portfolio, or tap Total Volume on Home.
+**Where:** side menu → **Portfolio**.
 
-<figure><img src="../.gitbook/assets/device-mockup_1.5x_postspark_2026-09-28_09-16-43.png" alt=""><figcaption></figcaption></figure>
+* **Cumulative Volume** for the period you pick, _across Spot, Earn and Launch_.
+* **Fees paid**, **Fees received** and **Trades**.
+* **Network fees paid**, in XLM: the Stellar network fees your account paid in the period.
+* **Volume by Section**: a bar showing each section's share.
+* One **card per section** with its own figures. The Earn card adds _Earned so far_.
+* **My Holdings**: your tokens. A coin from DyorHQ's retired launchpad is marked **Retired**.
+* **Activity**: what you did in the period.
 
-Everything here is computed from your wallet's own on-chain history.
-
-* **Cumulative Volume** for the selected period, "Across Spot, Perps, Launch and Moments".
-* **Fees paid**, **P\&L** (marked \* when a source is incomplete), **Claimed fees**, **Trades**.
-* **Volume by Section**: a bar and legend for Spot, Perps, Launch, Moments, Bridge.
-* One **card per section** with Volume, Fees, P\&L, Claimed (or Trades for Perps) and the trade count. Tap a card to jump to that tab. The Perps card notes _"Enable one-click trading in Profile → Perpl Trading to include your perps history."_ until you do.
-* **My Holdings**: **Assets** (top 6, "Show all") and **NFTs** (your Moment editions and other NFTs). Tapping an asset opens Swap; a Launchpad coin still on its curve opens its Launch page instead (its row says "Buy or sell on its Launch page" or "Sell on its Launch page"), and a past-cohort Moment coin opens its Moment page.
-* **Activity**: every swap, perp fill, curve trade, claim, collect, publish, Moment proceeds or pool-fee withdrawal and bridge in the period, with Monadscan links. Plain wallet sends and Perpl deposits/withdrawals live in Recent Activity instead.
+If part of your history couldn't be read, the screen says so rather than showing wrong totals: _"Part of your history couldn't be read just now, so some figures may be missing. Pull to refresh."_
 
 ## Recent Activity
 
-Profile → **Recent Activity** is the simpler, chronological list: launches, swaps, buys, sells, perp orders, sends, collects and claims from this device plus the last week of on-chain activity, each linking to Monadscan.
+**Where:** Profile → **Recent Activity**.
+
+A chronological list of what your account did on Stellar: swaps, launches, sends, deposits, Earn deposits and withdrawals, enabled assets and your account's setup. Each row shows the network fee it paid, or **Fee paid by DyorHQ**.
+
+* Filter chips include **Deposits** (assets that came in from another account, and Friendbot's test XLM), **Withdrawals** (assets you sent to another account) and **Transfers** (moves between your wallet and Earn).
+* A send or deposit shows the other account's public @handle when it has one, otherwise its short address.
+* **Open full history on StellarExpert** opens your account's page on the explorer, with every transaction.
+
+History isn't shown for a watched address.

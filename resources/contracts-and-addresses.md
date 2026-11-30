@@ -1,68 +1,56 @@
 # 📜 Contracts & Addresses
 
-Everything DyorHQ touches on Monad mainnet (chain ID 143). DyorHQ's own contracts are immutable (no proxies) and source-verified. Always confirm an address here or on [monadscan.com](https://monadscan.com) before interacting with it outside the app. This page is updated with each new contract release.
+Everything DyorHQ touches on the **Stellar testnet**. Always confirm an address here or on [StellarExpert](https://stellar.expert/explorer/testnet) before interacting with it outside the app.
 
-## DyorHQ Launchpad
+{% hint style="info" %}
+These are testnet addresses. Stellar resets its testnet from time to time, and contracts are redeployed afterwards, so the addresses change. This page is updated with each new contract release.
+{% endhint %}
 
-| Contract                            | Address                                      |
-| ----------------------------------- | -------------------------------------------- |
-| LaunchpadFactory                    | `0x3B1f5f562f5F61B980aBfDDbebD6cdF9a73b0b5b` |
-| LaunchDeployer                      | `0x4DE6B141249488Ab20f9BD04d78489Ae6b31EaC9` |
-| CurveDeployer                       | `0xc93BA85c831A21e8f964dF61ceBb8ea0386190bC` |
-| FeeEscrow                           | `0x690eaa0b66C3738887007a0D99ED90b5f5af86F1` |
-| HolderFeeSharing                    | `0x5358a136a50eE4F961B532064dc641E8F4Fa5656` |
-| MemeHook (Uniswap v4 hook)          | `0xb845b4Dd429684b67eeEa9D484F5e903B28360CC` |
-| GraduationExecutor (Uniswap v4)     | `0xFD1114592a066ceeE3979b08557516A161aDAc19` |
-| MondayGraduationExecutor            | `0xd655203ca7D5b46fB5cE1e4E0Fce79150E80A53A` |
-| LaunchLocker (Uniswap v4 positions) | `0x8A2BDd88169C600c3376495Da5e21D9E76119295` |
-| MondayFeeVault (Monday positions)   | `0x50E12ecC1d8138104Da52A67e93a014763B4A540` |
+## DyorHQ contracts
 
-Each launched coin has its own token and curve contracts; the token address is shown under **About** on its page. The factory's modules are sealed: none of them can be swapped for another contract.
+| Contract                         | Address                                                    | What it does                                                                 |
+| -------------------------------- | ---------------------------------------------------------- | ---------------------------------------------------------------------------- |
+| Launchpad                        | `CAEEBNR6DDXCRCHBDUGPG5AWND5L2PHHEK4A77PDPHR4MTS5XVFRTMPS` | Launches coins, runs their bonding curves, books fees, graduates and refunds. |
+| LP Locker                        | `CDIZ4NTKKCEETUL6RUPHCI35IRHAB7RKB5EOZFGHN7ZFPBXPCNCCWDMP` | Holds graduated coins' liquidity, locked forever, and collects its pool fees. |
+| Graduation executor (Soroswap)   | `CA7RDHGNXATQNQSIPA5P7U36NY33OPMLWICI4FFWXPYXZIWTAEBHV5BF` | Seeds a graduating coin's Soroswap pool.                                     |
+| Disperse                         | `CCCAZGM7QF64LMQFDMRQRVWFIYE4HALQONMS7MX72SA6CNS4YPSCWSXG` | Pays many recipients in one call. It has no admin, no fee and no storage, and never holds a balance. |
+| Retired launchpad                | `CDZD53SNMXM4H7GUHHCCMCCS3W3VRNSG63NXB4OPVK7OELYYIGKC5I6I` | DyorHQ's first Stellar launchpad. Sells and claims only.                     |
 
-## DyorHQ Moments
+Each launched coin is its own token contract. Its address is on its page, with **View on StellarExpert**.
 
-| Contract                        | Address                                      |
-| ------------------------------- | -------------------------------------------- |
-| MomentsFactory                  | `0x95eb7F5A88B10D9dF32aC54F48C767927fa80840` |
-| MomentCollect                   | `0xe6beb4A10827a2e50B155B7386b1369d504186Cc` |
-| MomentVesting                   | `0x6Eb483C1E1Be2b6700AD590ddE326B597a13649A` |
-| MomentGraduation                | `0x736dD4c4A09Ef41C508bb2175001eA038A3D5152` |
-| MomentLocker                    | `0xe86557E2B44c119B05948c918C9Eb0c1cE5331a0` |
-| MomentFeeHook (Uniswap v4 hook) | `0xDa7042CF42B26Be4d6816C9eeB1B0bee8e3Fe0cc` |
-| MomentBuyback                   | `0xFAf9Ad081d43F6A1b949DB81A2d7145F19845613` |
-| Guardian                        | `0x686C7A2886608082e698E0062EA3E4C408d43845` |
+## Venues and protocols
 
-Each Moment has its own coin (ERC-20) and NFT (ERC-721) contracts, shown under **About this Moment**. The NFT's `external_url` points to `https://dyorhq.fun/moments/c4/<id>`; with the DyorHQ app installed it opens the Moment in the app, as its name link does. The guardian can pause and unpause publishing, cancel a queued policy change and hand its role on; it can't move funds or change a published Moment. The platform and treasury wallets are the ones the **Publish** sheet shows; each Moment keeps the wallets it was published with.
+|                          | Address                                                    |
+| ------------------------ | ---------------------------------------------------------- |
+| Soroswap Router          | `CCJUD55AG6W5HAI5LRVNKAE5WDP5XGZBUDS5WNTIVDU7O264UZZE7BRD` |
+| Aquarius Router          | `CBCFTQSPDBAIZ6R6PJQKSQWKNKWH2QIV3I4J72SHWBIK3ADRRAM5A6GD` |
+| Blend pool (TestnetV2)   | `CCEBVDYM32YNYCVNRXQKDFFPISJJCV557CDZEIRBEE4NCV4KHPQ44HGF` |
 
-## Venues and infrastructure
+The Stellar DEX is part of the Stellar network itself and has no contract address.
 
-|                          | Address                                      |
-| ------------------------ | -------------------------------------------- |
-| Perpl Exchange           | `0x34B6552d57a35a1D042CcAe1951BD1C370112a6F` |
-| Uniswap v4 PoolManager   | `0x188d586Ddcf52439676Ca21A244753fA19F9Ea8e` |
-| Uniswap Universal Router | `0x0D97Dc33264bfC1c226207428A79b26757fb9dc3` |
-| Uniswap v4 Quoter        | `0xa222Dd357A9076d1091Ed6Aa2e16C9742dD26891` |
-| Uniswap v4 StateView     | `0x77395F3b2E73aE90843717371294fa97cC419D64` |
-| Uniswap v3 SwapRouter02  | `0xfE31F71C1b106EAc32F1A19239c9a9A72ddfb900` |
-| Uniswap v3 QuoterV2      | `0x661E93cca42AfacB172121EF892830cA3b70F08d` |
-| Permit2                  | `0x000000000022D473030F116dDEE9F6B43aC78BA3` |
-| Monday Trade SwapRouter  | `0xFE951b693A2FE54BE5148614B109E316B567632F` |
-| Monday Trade QuoterV2    | `0xB97eCD41Aef0F842E773C8F9905919cDE49880C9` |
-| Kuru Flow Entrypoint     | `0xb3e6778480b2E488385E8205eA05E20060B813cb` |
-| WMON                     | `0x3bd359C1119dA7Da1D913D1C4D2B7c461115433A` |
-| USDC                     | `0x754704Bc059F8C67012fEd69BC8A327a5aafb603` |
-| AUSD                     | `0x00000000eFE302BEAA2b3e6e1b18d08D69a9012a` |
-| aBIL                     | `0x4FC5B9f8933597D3ecf84d0611687E1Dc8DD576f` |
+## Assets
 
-The full curated token list is in [Supported Network & Assets](../getting-started/supported-network-and-assets.md).
+| Asset            | Contract                                                   | Notes                                                                       |
+| ---------------- | ---------------------------------------------------------- | --------------------------------------------------------------------------- |
+| XLM              | `CDLZFC3SYJYDZT7K67VZ75HPJVIEUVNIXF47ZG2FB2RMQQVU2HHGCYSC` | Stellar's native asset                                                      |
+| USDC             | `CBIELTK6YBZJU5UP2WWQEUCYKLPU6AUNZ2BQ4WWFEIE3USCIHMXQDAMA` | Circle's test USDC. Issuer `GBBD47IF6LWK7P7MDEVSCWR7DPUWV3NY3DTQEVFL4NAT4AQH3ZLLFLA5` |
+| Blend test USDC  | `CAQCFVLOBK5GIULPNZRGATJJMIZL5BSP7X5YJVMGCPTUEPFM4AVSRCJU` | Used only by Blend's testnet pool. Not Circle's USDC.                       |
 
-## Approvals the app may ask for
+## What the app will sign
 
-| Spender                                                       | Why                                                                                                                                                                                   |
-| ------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Permit2                                                       | Uniswap v4 swaps: an exact approval of the input token to Permit2, then a Permit2 allowance for the Universal Router for that amount, which expires about two minutes after it is set |
-| Uniswap SwapRouter02, Monday SwapRouter, Kuru Flow Entrypoint | Exact-amount approvals per swap                                                                                                                                                       |
-| LaunchAndBuyRouter / curves                                   | Pair-asset approval for developer buys (router) and curve buys (curve); coin approval for curve sells. The launch fee is paid in MON, no approval.                                    |
-| MomentCollect                                                 | An exact USDC approval of what each Moment collect costs                                                                                                                              |
-| Perpl Exchange                                                | AUSD approval for deposits                                                                                                                                                            |
-| Aurora deposit addresses                                      | Direct transfers when bridging (no approval)                                                                                                                                          |
+The app signs calls only to the contracts above and to the tokens involved in your action, and only the calls each action needs:
+
+| Action                     | What is signed                                                                                         |
+| -------------------------- | ------------------------------------------------------------------------------------------------------ |
+| Send                       | A payment, or the token's own `transfer` from you to the address you typed                             |
+| Swap                       | The venue's swap, plus enabling the asset you buy if needed                                            |
+| Earn                       | Blend's pool, to deposit or withdraw only                                                              |
+| Launch and curve trades    | The Launchpad's own calls                                                                              |
+| Disperse                   | The Disperse contract, which transfers straight from you to each recipient                             |
+| Enable an asset            | A trustline for the asset whose issuer the review shows                                                |
+
+The app never signs a token `approve`, so no contract is left with an allowance over your tokens.
+
+## Explorer
+
+Every transaction, address and contract in the app has a **View on StellarExpert** link. Your full history is under Profile → Recent Activity → **Open full history on StellarExpert**.

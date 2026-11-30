@@ -1,43 +1,49 @@
 # 📉 Slippage & Price Impact
 
-Two different things protect you on a swap. **Slippage tolerance** is your limit; **price impact** is a measurement.
+Two numbers decide what a swap actually brings you. They are different things.
 
-## Slippage tolerance
+* **Price impact** is what *your own trade* does to the pool's price. A large trade in a small pool gets a worse price for every extra unit.
+* **Slippage** is how far the price may move *between your quote and the moment the swap settles*, for instance because someone else traded first.
 
-Slippage is how far the price may move between your quote and settlement. If a swap would fill worse than your tolerance allows, it **cancels instead of filling worse**. The **Minimum received** row on every confirmation is your quote minus the tolerance.
+## Slippage
 
-**Default: 0.5%.** Tap the slippage button (top right of the Swap screen) to change it
+Slippage tolerance sets your **Minimum received**. If the swap would bring less, it fails instead of filling worse, and you pay only the network fee.
 
-<figure><img src="../.gitbook/assets/device-mockup_1.5x_postspark_2026-09-24_11-14-29.png" alt=""><figcaption></figcaption></figure>
+* The default is **1%**.
+* The slippage sheet offers **0.1%**, **0.5%**, **1%** and **3%**, or a custom value.
+* On Stellar, slippage is from **0.01%** to **10%**. A custom value outside that range is capped.
+* Your choice is remembered for your account.
 
-| Preset | The app's hint                            |
-| ------ | ----------------------------------------- |
-| 0.1%   | Tightest price. Best for stable pairs.    |
-| 0.5%   | Balanced, recommended for most swaps.     |
-| 1%     | More forgiving when the market is moving. |
-| 3%     | For volatile or low-liquidity pairs.      |
-| Custom | Any value above 0 up to 50%.              |
-
-Warnings: at 5% or more the sheet says a high tolerance can fill at a much worse price; at 0.1% or less it warns a swap can fail in a fast-moving market.
-
-Once a quote is selected, the line under the quote list reads: _"Minimum received X QT at Y% slippage. Quotes refresh every 15 seconds."_
-
-{% hint style="info" %}
-The Swap slippage setting is separate from **Profile → Trading Preferences → Max Slippage**, which is the default for perps market orders (0.1% / 0.5% / 1% / 2%). Both start at 0.5%.
-{% endhint %}
+A lower tolerance protects your price but fails more often when the market moves. A higher one fills more reliably at a worse worst case.
 
 ## Price impact
 
-Price impact is how much your own trade moves the venue's price. DyorHQ measures it against the venue's marginal price by quoting a tiny slice of your amount and comparing. Each Uniswap and Monday quote shows **Impact X%**; Kuru Flow does not report impact.
+DyorHQ measures a route's price impact against its own pool's spot price and shows it beside the best route and in the review.
 
-When impact is above **1%**, the figure is highlighted in the attention colour. The app never blocks a high-impact swap; it's your call. Large trades in thin pools are where a different venue, a smaller size, or a two-step route pays off.
+| Price impact      | What the app does                                                                                                      |
+| ----------------- | ---------------------------------------------------------------------------------------------------------------------- |
+| Under 3%          | Shows the figure.                                                                                                      |
+| From 3%           | Highlights the figure.                                                                                                 |
+| 5% or more        | Says the pool is thin: _"you get about X% less than its price for a small amount"_. The button becomes **Swap Anyway**. |
+| 10% or more       | Asks in the review, and you must **hold** the button to confirm.                                                       |
+| A buy above 15%   | Blocked. The button reads **Price Impact Too High**.                                                                   |
 
-## Approvals and Permit2
+A blocked buy tells you how to get through: _"Up to 427 USDC moves it under 5%."_ Swap a smaller amount, or split the trade.
 
-* ERC-20 inputs are approved for the exact amount you're swapping, and the swap uses that approval up, so most ERC-20 swaps start with an approval step. The confirmation lists each approval as its own step. A step is skipped only when an existing allowance already covers the amount. An older unlimited allowance is replaced with an exact one, not reused.
-* Uniswap v4 uses **Permit2**. The app approves exactly the input amount to Permit2, then sets a Permit2 allowance to the Universal Router for that amount, which expires two minutes after it's set.
-* Kuru Flow, Uniswap v3 and Monday Trade get exact-amount approvals too.
+### What counts as a buy
 
-## Why a quote can change
+A buy is a swap that pays with **XLM or USDC**. Only buys are blocked. **Selling is never blocked**, so you can always exit a position, whatever the impact.
 
-Quotes are re-fetched every 15 seconds while an amount is entered. If the market moves between your review and your tap, the slippage floor is what protects you. The route and venue you chose stay fixed once you tap Swap.
+### Allow High Price Impact Buys
+
+Profile → **Trading Preferences** → **Allow High Price Impact Buys**. Off by default. When on, a buy that would move the price more than 15% can go through. It still asks you to hold to confirm.
+
+DyorHQ's server applies the same block from its own quote, so the limit doesn't depend on the app alone.
+
+### When the impact can't be read
+
+The app shows **Price impact unknown**, never zero, with _"We couldn't read this swap's price impact. Check what you receive before you swap."_ The review asks once more before it sends.
+
+## Curve trades
+
+Trades on a launch coin's bonding curve use a fixed **1%** slippage. See [Trading on the Curve](../launchpad/trading-on-the-curve.md).

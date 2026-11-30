@@ -1,49 +1,62 @@
 # Screenshots to capture
 
-Every page marks where a screenshot goes with a 📸 callout. Capture each on a 6.9" iPhone from the current build, save it under this folder with the filename below, then replace the callout with `![](.gitbook/assets/<file>)` (or drop the image in GitBook's editor at that spot).
+Capture each on a 6.9" iPhone from the current build, in English, all in the same appearance (light or dark), on a funded testnet account. Save it under this folder with the filename below. Never show a recovery phrase, a secret key or a personal email address.
 
 | File | Page | What to capture |
 | --- | --- | --- |
-| `00-home.png` | README.md | Home screen (hero card with total value, Spot / Perps / Launch / Moments split). |
-| `01-welcome.png` | getting-started/quickstart.md | Welcome screen (DyorHQ wordmark, rotating feature cards, "Get Started" button). |
-| `02-get-started.png` | getting-started/create-your-account.md | "Get started" screen. |
-| `03-receive.png` | getting-started/fund-your-wallet.md | Receive sheet. |
-| `04-first-swap.png` | getting-started/quickstart.md | Swap screen with a MON → USDC quote list showing the "Best" tag. |
-| `05-signup.png` | getting-started/create-your-account.md | Sign Up form with the password strength meter and the acknowledgement toggle. |
-| `06-import.png` | getting-started/create-your-account.md | Import Wallet screen with "Recovery Phrase / Private Key" switch and the "Wallet found" preview. |
-| `07-tab-bar.png` | platform/app-tour.md | Home tab with the tab bar visible (Home · Launch · Trade · Moments). |
-| `08-side-menu.png` | platform/app-tour.md | Side menu open. |
-| `10-swap.png` | spot/swap.md | Swap screen with an amount entered and the three-venue Quotes list. |
-| `11-slippage.png` | spot/slippage-and-price-impact.md | Slippage sheet with the four presets and the Custom field. |
-| `12-token-picker.png` | spot/adding-tokens.md | "Choose a Token" sheet with a pasted contract address showing under "By address". |
-| `20-perps.png` | perps/overview.md | Perps screen in Trade view showing the market header, order ticket and Long/Short buttons. |
-| `21-transfer.png` | perps/deposit-and-withdraw.md | Transfer sheet, "Spot → Perps" selected, with the "In wallet" and "Free on Perpl" footers. |
-| `22-one-click.png` | perps/one-click-trading.md | Perpl Trading settings screen showing Status, the Connection section and "Enable One-Click Trading". |
-| `23-order-ticket.png` | perps/placing-orders.md | The order ticket with Limit selected, TP/SL fields open and the summary rows (Liq. Price, Max, Fee). |
-| `24-positions.png` | perps/managing-positions.md | Positions tab with an open position card showing "Add Margin" and "Close". |
-| `30-launchpad.png` | launchpad/overview.md | Launch tab showing the Graduated and Explore sections with coin cards. |
-| `31-launch-form.png` | launchpad/launch-a-coin.md | "Launch a Coin" form with the Image, Coin, Links and Pairing sections visible. |
-| `32-launch-confirm.png` | launchpad/launch-a-coin.md | The "Launch $TICKER" confirmation sheet. |
-| `33-curve-trade.png` | launchpad/trading-on-the-curve.md | A coin page in Bonding state: header with graduation gauge, price chart and the "Trade on the Curve" ticket. |
-| `34-graduated.png` | launchpad/graduation.md | A graduated coin page with the "Graduated" section and the "Swap TICKER on Uniswap v4" button. |
-| `35-holder-rewards.png` | launchpad/fees-and-rewards.md | "Your Holdings" section on a coin page with Pending rewards and the Claim Rewards button. |
-| `36-my-launchpad.png` | launchpad/my-launchpad.md | My Launchpad with the Portfolio / Launched / Holdings stats, Claimable Fees and the Holdings tab. |
-| `40-moments-feed.png` | moments/overview.md | Moments feed with the All / Collecting / Graduated filter and a few Moment cards. |
-| `41-publish.png` | moments/publish-a-moment.md | "Publish a Moment" form with a photo chosen and the Media, Moment and Economics sections. |
-| `42-publish-confirm.png` | moments/publish-a-moment.md | The "Publish TICKER" confirmation sheet. |
-| `43-collect.png` | moments/collect-a-moment.md | A Moment page with the Collect section: Editions stepper, You pay / You get rows and the "Collect N Editions" button. |
-| `44-claim.png` | moments/graduation-and-vesting.md | "Your Position" on a graduated Moment showing Claimable now, Claimed, Vested % and the Claim button. |
-| `45-creator-earnings.png` | moments/earnings-and-fees.md | "You Created This" section with Withdraw Proceeds and allocation rows. |
-| `46-my-moments.png` | moments/my-moments.md | My Moments with the four tiles (Pending / Claimable now / Still vesting / Claimed), the Claim All button and the Your Moments list. |
-| `50-home-full.png` | wallet/home-and-portfolio.md | Home tab, full length (hero, quick actions, Allocation, Top Tokens, My Holdings). |
-| `51-portfolio.png` | wallet/home-and-portfolio.md | Portfolio screen with Cumulative Volume, the four metrics, Volume by Section and a section card. |
-| `52-send.png` | wallet/send-receive-transfer.md | Send sheet with an address, token picker and amount. |
-| `53-bridge.png` | wallet/bridge.md | Bridge screen with Base → Monad selected, an amount, and the fee / time / route summary. |
-| `54-notifications.png` | wallet/notifications-and-price-alerts.md | Notification center with a few entries and the kind filter chips. |
-| `55-price-alert.png` | wallet/notifications-and-price-alerts.md | "New Alert" sheet with token, Rises above / Falls below and Target. |
-| `56-profile.png` | wallet/profile-and-settings.md | Profile screen, full length. |
-| `57-trading-prefs.png` | wallet/profile-and-settings.md | Trading Preferences screen (Default Leverage stepper and Max Slippage picker). |
-| `58-social.png` | wallet/dyorhq-social.md | DyorHQ Social screen with avatar, handle, display name and bio filled in. |
-| `59-export.png` | wallet/export-sign-out-delete.md | Export Wallet screen for an imported wallet, key hidden, with the "Reveal Private Key" button and the warning text. |
-| `60-delete-account.png` | wallet/export-sign-out-delete.md | Delete Account sheet with the "What is deleted" list, the acknowledgement toggle and the "Type DELETE to confirm" field. |
-| `61-get-help.png` | resources/official-links.md | Get Help screen. |
+| `00-home.png` | README.md, platform/app-tour.md | Home on a funded account: balance card (Avail. Balance, In Use), the Deposit / Withdraw / Transfer / Disperse buttons, and the tab bar (Home · Swap · Earn · Launch). |
+| `01-landing.png` | getting-started/quickstart.md | First screen, signed out: the tour picture, Continue with Apple / Google / email / a passkey, and More options. |
+| `02-setting-up.png` | getting-started/quickstart.md | "Setting up your account" with its three rows: Creating your account, Adding USDC, Checking the network fee. |
+| `03-first-task.png` | getting-started/quickstart.md | "Your first task" with the Get 10,000 test XLM button and Later. |
+| `04-all-set.png` | getting-started/quickstart.md | "You're all set" with "What do you want to try first?" and the Swap / Earn / Launch / Disperse list. |
+| `05-more-options.png` | getting-started/create-your-account.md | The More options sheet: Recovery phrase or secret key, I already have a passkey, Email and password, Watch an address. |
+| `06-email-code.png` | getting-started/create-your-account.md | "Check your email" with the 6-digit code field (the app hides most of the address). |
+| `07-import.png` | getting-started/create-your-account.md | Import a wallet with the Recovery phrase / Secret key switch and the "Wallet found" card. Use a throwaway testnet wallet and keep the phrase field hidden or empty. |
+| `08-watch.png` | getting-started/create-your-account.md | Watch an address with a G… address entered and the View only preview card. |
+| `09-deposit.png` | getting-started/fund-your-wallet.md, wallet/send-receive-transfer.md | The Deposit sheet: QR code, address, Copy, Share, and Fund with Friendbot. |
+| `10-add-funds.png` | getting-started/fund-your-wallet.md | Home's add-funds card on an unfunded account: "Add funds to start trading" and Fund with Friendbot. |
+| `11-side-menu.png` | platform/app-tour.md | The side menu open: profile row, Home, Spot, Earn, Launch, Disperse, Portfolio, Get Help, and the "Stellar testnet" footer. |
+| `12-review.png` | platform/app-tour.md, platform/self-custody-and-security.md | Any review sheet (a Send review is best) showing its rows, Network fee and the "Your phone checks…" line. |
+| `13-security.png` | platform/self-custody-and-security.md | Profile → Security: the Passkeys section and App Lock with Require Face ID. |
+| `20-swap.png` | spot/swap.md, getting-started/quickstart.md | Swap with XLM → USDC and an amount entered: You Pay, You Receive, the "via <venue>" line, Price impact, Minimum received, Review Swap. |
+| `21-swap-review.png` | spot/swap.md | The swap review: You pay, You receive, Minimum received, Venue, Route, Slippage, Price impact, Value, Network fee. |
+| `22-price-impact-blocked.png` | spot/swap.md, spot/slippage-and-price-impact.md | Swap with a buy above 15% price impact: the Price Impact Too High button and the "Up to … moves it under 5%" line. |
+| `23-swap-history.png` | spot/swap.md | Swap History with a few swaps. |
+| `24-slippage.png` | spot/slippage-and-price-impact.md | The slippage sheet with the four presets, the custom field and the 0.01%–10% note. |
+| `25-swap-anyway.png` | spot/slippage-and-price-impact.md | Swap at 5% or more price impact: the "This pool is thin" line and the Swap Anyway button. |
+| `26-trading-prefs.png` | spot/slippage-and-price-impact.md, wallet/profile-and-settings.md | Profile → Trading Preferences with Allow High Price Impact Buys. |
+| `27-search.png` | spot/adding-tokens.md | Token search with results: listed assets, the DyorHQ launches section, and "Unverified: in your wallet" if you have one. |
+| `28-token-unverified.png` | spot/adding-tokens.md | The page of an Unverified token, with its warning and its issuer or contract under About. |
+| `29-token-xlm.png` | spot/adding-tokens.md | XLM's token page: price with the mainnet-price note, chart, balance and the Locked row. |
+| `30-earn.png` | earn/overview.md | Earn tab: market header with Supply APY and status chip, the rates column, and the Deposit / Withdraw ticket. |
+| `31-select-market.png` | earn/overview.md | Select Market with both markets, their Supply APY and utilization. |
+| `32-earn-position.png` | earn/overview.md | Earn's Position tab with Supplied, Earned and Supply More. |
+| `33-supply-review.png` | earn/deposit-and-withdraw.md | The "Supply to Earn" review. |
+| `34-transfer.png` | earn/deposit-and-withdraw.md, wallet/send-receive-transfer.md | Home → Transfer with Spot → Earn selected, the market row and "In wallet". |
+| `40-launch-board.png` | launchpad/overview.md | Launch tab with the Graduated and Explore sections, coin cards, and the My Launchpad and New Launch buttons. |
+| `41-launch-form.png` | launchpad/launch-a-coin.md | Launch a Coin, top of the form: image with the preview card, Coin (name, ticker, description) and Pairing. |
+| `42-launch-advanced.png` | launchpad/launch-a-coin.md | Launch a Coin, Advanced open: Creator tax, Share fees with holders, Fee recipient, Wallet exempt from the early-buy tax. |
+| `43-launch-review.png` | launchpad/launch-a-coin.md | The launch review with Graduation venue, Launch fee, Creator tax, Fee sharing and the waiting-time rows. |
+| `44-coin-curve.png` | launchpad/trading-on-the-curve.md | A coin on its curve: header with price, Market cap and the Graduation gauge, the chart, and the Buy / Sell ticket. |
+| `45-coin-graduated.png` | launchpad/graduation.md | A graduated coin's page with the Graduated section and "Swap TICKER on Soroswap". |
+| `46-holder-rewards.png` | launchpad/fees-and-rewards.md | Your Holdings on a coin page: Balance, Value, Pending rewards and Claim Rewards. |
+| `47-creator-fees.png` | launchpad/fees-and-rewards.md | Creator Fees on a coin you launched with fee sharing off: Curve fee share, Claim Creator Fees, Change Fee Recipient. |
+| `48-my-launchpad.png` | launchpad/my-launchpad.md | My Launchpad: the summary, the Total fees / Received / Claimable tiles, Claim All, and the Holdings / Launches / Activity switch. |
+| `50-disperse.png` | disperse/pay-many-addresses.md | Disperse with a token chosen and several recipients listed, showing Total to send, Recipients and Balance after. |
+| `51-disperse-paste.png` | disperse/pay-many-addresses.md | Paste list with a few lines pasted and the Review lines button. |
+| `52-disperse-lines.png` | disperse/pay-many-addresses.md | Review lines with the All / Valid / Duplicates / Invalid filters and a duplicate showing Merge and Skip. |
+| `53-disperse-issues.png` | disperse/pay-many-addresses.md | Disperse with the "issues to fix" card showing (for example a recipient that hasn't enabled the token). |
+| `54-disperse-review.png` | disperse/pay-many-addresses.md | The Disperse review: Recipients, Transactions and "Read every address and amount". |
+| `55-disperse-result.png` | disperse/pay-many-addresses.md | The result "Sent to everyone". |
+| `60-home-full.png` | wallet/home-and-portfolio.md | Home, full length: balance card, quick actions, Allocation, Top Tokens, My Holdings. |
+| `61-portfolio.png` | wallet/home-and-portfolio.md | Portfolio: Cumulative Volume, Fees paid / Fees received / Trades, Volume by Section and a section card. |
+| `62-recent-activity.png` | wallet/home-and-portfolio.md | Profile → Recent Activity with the filter chips and a few rows showing their fees. |
+| `63-send.png` | wallet/send-receive-transfer.md | The Send sheet with an asset, a G… address, an amount and the Memo field. |
+| `64-notifications.png` | wallet/notifications-and-price-alerts.md | The notification center with a few entries ending in "Stellar testnet". |
+| `65-profile.png` | wallet/profile-and-settings.md | Profile, full length: header with Edit, Wallet, Settings, Network, Sign Out and Delete Account. |
+| `66-edit-profile.png` | wallet/profile-and-settings.md | Edit Profile with a handle typed and "This handle is available." |
+| `67-report-profile.png` | wallet/profile-and-settings.md | The Report Profile sheet with its four reasons. |
+| `68-stellar-account.png` | wallet/profile-and-settings.md | The Stellar account page: Stellar address, Minimum balance, Secured by. |
+| `69-manage-wallets.png` | wallet/export-sign-out-delete.md | Manage Wallets with This Wallet and the export section, key hidden. |
+| `70-delete-account.png` | wallet/export-sign-out-delete.md | Delete Account with the What is deleted list, the acknowledgement switch and the DELETE field. |
+| `71-get-help.png` | resources/official-links.md | The Get Help screen. |
