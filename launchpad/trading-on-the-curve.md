@@ -64,7 +64,7 @@ Buying in the first seconds without an exemption means losing almost all of what
 
 ### Where the fees go
 
-Half of the curve fee and early-buy tax goes to DyorHQ. The other half, plus the creator tax, goes to the creator (or the fee recipient they set), or to holders as rewards when fee sharing is on. See [Creator Fees & Holder Rewards](fees-and-rewards.md).
+Half of the curve fee and early-buy tax goes to Alliodesk. The other half, plus the creator tax, goes to the creator (or the fee recipient they set), or to holders as rewards when fee sharing is on. See [Creator Fees & Holder Rewards](fees-and-rewards.md).
 
 ## How the price moves
 

@@ -43,4 +43,4 @@ Tap the market row to choose among Earn's markets, each with its APY.
 
 * **Withdrawals depend on liquidity.** Your funds are lent out. If utilization is very high, a withdrawal may have to wait until borrowers repay or others deposit. **Free to withdraw** shows what the market can pay out at once.
 * **Rates move.** The APY you see is today's, not a fixed rate.
-* **Blend is a third-party protocol.** DyorHQ doesn't control it. See [Risk Disclosures](../resources/risk-disclosures.md).
+* **Blend is a third-party protocol.** Alliodesk doesn't control it. See [Risk Disclosures](../resources/risk-disclosures.md).

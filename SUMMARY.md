@@ -1,6 +1,6 @@
 # Table of contents
 
-* [👋 Welcome to DyorHQ](README.md)
+* [👋 Welcome to Alliodesk](README.md)
 
 ## 🏁 Getting Started
 

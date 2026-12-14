@@ -4,7 +4,7 @@
 
 **APY.** Annual percentage yield: the yearly rate a market pays or charges. On Earn, **Supply APY** is what lenders earn and **Borrow APY** is what borrowers pay. Both move with demand.
 
-**Aquarius.** A Stellar exchange, and one of the three venues DyorHQ quotes for every swap.
+**Aquarius.** A Stellar exchange, and one of the three venues Alliodesk quotes for every swap.
 
 **Blend test USDC.** A test token that only Blend's testnet pool uses. It carries the **Blend test** badge and isn't Circle's USDC.
 
@@ -20,11 +20,11 @@
 
 **Creator tax.** An optional fee of 0% to 10% that a coin's creator sets at launch. It applies to curve trades only and stops at graduation.
 
-**Curve fee.** The 1% fee on every curve trade, split between DyorHQ and the creator or holders.
+**Curve fee.** The 1% fee on every curve trade, split between Alliodesk and the creator or holders.
 
 **Developer buy.** An optional first buy of a coin by its creator, made in the launch itself.
 
-**Disperse.** DyorHQ's feature for paying many addresses in one confirmation, and the contract that makes the transfers.
+**Disperse.** Alliodesk's feature for paying many addresses in one confirmation, and the contract that makes the transfers.
 
 **Early-buy tax.** A tax on buys in the first 20 seconds after a launch: 98%, then 25%, 3% and 0.3% in 5-second steps. It discourages sniping.
 
@@ -38,7 +38,7 @@
 
 **Graduation.** The moment a launch coin leaves its curve: its raised funds seed a Soroswap pool whose liquidity is locked forever.
 
-**Handle.** Your public @name on DyorHQ, shown with your photo beside your launches and trades.
+**Handle.** Your public @name on Alliodesk, shown with your photo beside your launches and trades.
 
 **Holder rewards.** The share of a coin's fees paid to its holders when fee sharing is on.
 
@@ -56,13 +56,15 @@
 
 **Minimum balance.** The XLM Stellar keeps in every account: 1 XLM for the account and 0.5 XLM for each enabled asset.
 
-**Minimum received.** The least a swap may bring you, set by your slippage. Below it, the swap fails.
+**Minimum received.** The least a swap may bring you, set by your slippage. Swap's Details and the review show it. Below it, the swap fails.
 
 **Network fee.** What the Stellar network charges for a transaction, paid in XLM.
 
+**News.** The side menu's crypto headlines, from the publishers' own feeds.
+
 **Pair asset.** The asset a launch coin is priced in and raises on its curve: XLM or USDC.
 
-**Passkey.** A sign-in kept by your device and unlocked with Face ID or Touch ID. A DyorHQ passkey account's wallet key is derived from it.
+**Passkey.** A sign-in kept by your device and unlocked with Face ID or Touch ID. An Alliodesk passkey account's wallet key is derived from it.
 
 **Price impact.** How much your own trade moves a pool's price.
 
@@ -74,25 +76,27 @@
 
 **Review.** The sheet that shows what an action will do before you confirm it. Your phone signs only what the review showed.
 
+**Route.** The way a swap goes: the venues and pools it passes through and, when the amount is split across several paths, the share each path takes. Swap's **Route** sheet shows it.
+
 **Secret key.** The key that controls a Stellar account. It starts with **S**. Never share it.
 
-**Self-custodial.** DyorHQ never holds your keys or funds. Depending on how you sign in, your key is derived from your passkey, kept on your iPhone, or held by Privy for your sign-in.
+**Self-custodial.** Alliodesk never holds your keys or funds. Depending on how you sign in, your key is derived from your passkey, kept on your iPhone, or held by Privy for your sign-in.
 
 **Slippage.** How far the price may move between your quote and settlement before the swap fails instead of filling worse.
 
 **Sniping.** Buying a coin with a bot in the first instants after launch, ahead of everyone else. The early-buy tax exists to make it unprofitable.
 
-**Soroswap.** A Stellar exchange. One of DyorHQ's swap venues, and the pool a launch graduates into.
+**Soroswap.** A Stellar exchange. One of Alliodesk's swap venues, and the pool a launch graduates into.
 
 **Spot.** The app's word for the tokens in your wallet and for swapping them. The side menu's Spot row opens the Swap tab, and Transfer moves funds between Spot and Earn.
 
-**Stellar DEX.** The exchange built into the Stellar network. One of DyorHQ's swap venues.
+**Stellar DEX.** The exchange built into the Stellar network. One of Alliodesk's swap venues.
 
 **StellarExpert.** The block explorer the app links to for addresses, contracts and transactions.
 
 **Testnet.** Stellar's test network. Its assets have no value, and Stellar resets it from time to time.
 
-**Unverified.** The badge on an asset or token DyorHQ doesn't list.
+**Unverified.** The badge on an asset or token Alliodesk doesn't list.
 
 **USDC.** A dollar stablecoin issued by Circle. On testnet, Circle's test USDC.
 

@@ -12,30 +12,30 @@ What you can export depends on how you signed in.
 
 * It asks for your passkey every time and is never stored.
 * The words hide after a minute unless you keep them showing.
-* The phrase is a second way in: it opens the same Stellar wallet in DyorHQ through **Import a wallet**, or in another Stellar wallet such as Freighter, LOBSTR or xBull, even without your passkey.
+* The phrase is a second way in: it opens the same Stellar wallet in Alliodesk through **Import a wallet**, or in another Stellar wallet such as Freighter, LOBSTR or xBull, even without your passkey.
 
 ### Imported wallets
 
 **Export Wallet → Show Stellar secret key** reveals the key (it starts with S) after Face ID or your passcode. The key never leaves your device. Import it into any Stellar wallet to reach the same account.
 
-Only the recovery phrase or secret key you imported brings this wallet back in DyorHQ, so keep your own copy.
+Only the recovery phrase or secret key you imported brings this wallet back in Alliodesk, so keep your own copy.
 
 ### Apple, Google and email accounts
 
-These use a Privy wallet secured by your sign-in. The screen states: _"Your Stellar wallet's key is held by Privy, not DyorHQ."_ The same sign-in opens the wallet on any device.
+These use a Privy wallet secured by your sign-in. Manage Wallets states: _"Privy holds this wallet's key, not Alliodesk."_ The same sign-in opens the wallet on any device.
 
 Key export isn't available for these accounts yet. The **Export Wallet** row reads _"Key export for this wallet type isn't set up in this build yet."_ To move your funds to another wallet, send them.
 
 ### Email and password accounts
 
-An account made with an email and a password in an earlier version of DyorHQ can show its Stellar secret key under **Export Wallet**, like an imported wallet.
+An account made with an email and a password in an earlier version of the app, when it was called DyorHQ, can show its Stellar secret key under **Export Wallet**, like an imported wallet.
 
 ### Watched addresses
 
 There is no key to export.
 
 {% hint style="danger" %}
-Anyone with your recovery phrase or secret key has full control of your funds. Never share them. DyorHQ support will never ask for them. Only enter them into DyorHQ or a wallet you trust. A hardware wallet is safest.
+Anyone with your recovery phrase or secret key has full control of your funds. Never share them. Alliodesk support will never ask for them. Only enter them into Alliodesk or a wallet you trust. A hardware wallet is safest.
 {% endhint %}
 
 ## Sign out
@@ -68,8 +68,8 @@ Depending on how you signed in, also:
 
 | Sign-in                  | Also deleted                                                                                                   |
 | ------------------------ | -------------------------------------------------------------------------------------------------------------- |
-| **Apple, Google, email** | Your sign-in account at Privy, including its wallet. Your DyorHQ profile data, alerts and notification history.  |
-| **Passkey**              | Your passkey: DyorHQ asks your passkey app to remove it. Your DyorHQ profile data, alerts and notification history. |
+| **Apple, Google, email** | Your sign-in account at Privy, including its wallet. Your Alliodesk profile data, alerts and notification history. |
+| **Passkey**              | Your passkey: Alliodesk asks your passkey app to remove it. Your Alliodesk profile data, alerts and notification history. |
 | **Imported**             | The imported key on this iPhone, and the balances, settings and caches kept for it.                            |
 
 Your public profile is deleted first, then everything on the iPhone. If the profile can't be deleted, for example with no connection, **nothing is deleted** and you can try again.
@@ -92,12 +92,12 @@ Deleting your account doesn't move your funds, but it can remove your only way t
 2. Type **DELETE** in the confirmation field.
 3. Tap **Delete Account**. Passkey accounts tap **Delete with Face ID** instead.
 
-If you signed in with Apple, the screen also tells you how to remove DyorHQ from Sign in with Apple in iOS Settings.
+If you signed in with Apple, the screen also tells you how to stop using Sign in with Apple for the app in iOS Settings, where it may be listed as Alliodesk or DyorHQ.
 
 {% hint style="warning" %}
 Deletion cannot be undone.
 {% endhint %}
 
-## Accounts from an earlier version of DyorHQ
+## Accounts from an earlier version
 
-If your account had a wallet in an earlier version of DyorHQ on the Monad network, Profile shows a **Monad wallet** row. That wallet is still yours. DyorHQ no longer shows its balances or signs for it: tap **Export Key** and import the key into a wallet app that supports Monad to move what it holds.
+If your account had a wallet on the Monad network in an earlier version of the app, when it was called DyorHQ, Profile shows a **Monad wallet** row. That wallet is still yours. Alliodesk no longer shows its balances or signs for it: tap **Export Key** and import the key into a wallet app that supports Monad to move what it holds.

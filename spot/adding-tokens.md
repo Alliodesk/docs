@@ -1,16 +1,16 @@
 # 🔎 Adding Any Stellar Token
 
-DyorHQ lists a short set of assets, but you can find and trade any Stellar asset or token.
+Alliodesk lists a short set of assets, but you can find and trade any Stellar asset or token.
 
 ## Search
 
-Search finds:
+Tap a token pill in Swap to open **Choose a Token**, and search by symbol, name or address. Search finds:
 
 * **Listed assets**: XLM and USDC.
-* **DyorHQ launches** that match by name or ticker. Anyone can launch a coin on DyorHQ: this section says where a coin was made, not that DyorHQ vouches for it.
-* **Unverified: in your wallet**: assets you hold that DyorHQ doesn't list.
+* **Alliodesk launches** that match by name or ticker. Anyone can launch a coin on Alliodesk: this section says where a coin was made, not that Alliodesk vouches for it.
+* **Unverified: in your wallet**: assets you hold that Alliodesk doesn't list.
 
-If nothing matches, the app says _"No token matches. Paste a contract address to add any Stellar token."_
+If nothing matches, the app says _"No match. Paste a contract address to add a token."_
 
 ## Add a token by address
 
@@ -19,15 +19,15 @@ Paste one of these into search:
 * A **contract address** (starts with C) for a Stellar token.
 * **CODE:ISSUER** for a classic Stellar asset, where the issuer is its G… address.
 
-The token is named by its own code or symbol and shown as **Unverified**.
+It appears under **By address**, named by its own code or symbol and shown as **Unverified**.
 
 ## What the badges mean
 
 | Badge                 | Meaning                                                                                                                                 |
 | --------------------- | --------------------------------------------------------------------------------------------------------------------------------------- |
-| **Unverified**        | DyorHQ didn't list this asset. Anyone can issue a Stellar asset with any code, including a real one's. Check the issuer or the contract. |
+| **Unverified**        | Alliodesk didn't list this asset. Anyone can issue a Stellar asset with any code, including a real one's. Check the issuer or the contract. |
 | **Not the real USDC** | A look-alike: it carries a listed asset's code but isn't it. The badge names the code it imitates.                                      |
-| **DyorHQ Launch**     | Launched on the DyorHQ launchpad.                                                                                                       |
+| **Alliodesk Launch**  | Launched on the Alliodesk launchpad.                                                                                                    |
 | **Blend test**        | Blend's own test USDC, used only by its testnet pool.                                                                                   |
 
 {% hint style="warning" %}
@@ -38,7 +38,7 @@ A token's name proves nothing. A classic asset is identified by its **code and i
 
 A token's page shows its price and chart, your balance, and under **About** its code and its issuer or contract, with **View on StellarExpert**.
 
-* A token DyorHQ lists no market for shows **No market**: it has no price or chart in the app.
+* A token Alliodesk lists no market for shows **No market**: it has no price or chart in the app.
 * For XLM, the page shows how much is **Locked** as your account's minimum balance and for open offers.
 * A launch coin's page links to its Launch page while it's on its curve (**Trade TICKER on its Launch page**), and shows its Soroswap price once it has graduated.
 

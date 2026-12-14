@@ -48,7 +48,7 @@ Your recent activity on the launchpad.
 
 ## Retired
 
-Coins you hold or launched on DyorHQ's retired launchpad. A coin still on its curve there can be sold, not bought, and its creator fees can still be claimed.
+Coins you hold or launched on Alliodesk's retired launchpad. A coin still on its curve there can be sold, not bought, and its creator fees can still be claimed.
 
 ## Dollar values
 

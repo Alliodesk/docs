@@ -1,16 +1,16 @@
 # 🔔 Notifications
 
-DyorHQ tells you when your actions settle, with iPhone notifications and an in-app notification center.
+Alliodesk tells you when your actions settle, with iPhone notifications and an in-app notification center.
 
 {% hint style="info" %}
-Notifications are made on your iPhone while DyorHQ is open. iOS pauses the app in the background, so nothing reaches your lock screen while DyorHQ is closed. Everything is also kept in the in-app center.
+Notifications are made on your iPhone while Alliodesk is open. iOS pauses the app in the background, so nothing reaches your lock screen while Alliodesk is closed. Everything is also kept in the in-app center.
 {% endhint %}
 
 ## Turning notifications on
 
 **Where:** Profile → **Notifications** → **Enable Notifications**.
 
-Turning it on asks for iOS permission. If notifications are off for DyorHQ in iOS Settings, the screen tells you: _"Notifications are turned off for DyorHQ in iOS Settings. Enable them there to receive alerts."_
+Turning it on asks for iOS permission. If notifications are off for Alliodesk in iOS Settings, the screen tells you: _"Notifications are off for Alliodesk in iOS Settings. Turn them on there to get alerts."_
 
 ## What you're told about
 

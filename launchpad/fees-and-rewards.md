@@ -6,13 +6,13 @@ Every launch earns fees from trading. At launch, the creator decides who gets th
 
 | When                 | Fee                                                                 | Split                                                                                |
 | -------------------- | ------------------------------------------------------------------- | ------------------------------------------------------------------------------------ |
-| **On the curve**     | 1% curve fee, plus the early-buy tax in the first 20 seconds        | 50% DyorHQ, 50% creator or holders                                                   |
+| **On the curve**     | 1% curve fee, plus the early-buy tax in the first 20 seconds        | 50% Alliodesk, 50% creator or holders                                                |
 | **On the curve**     | Creator tax, 0% to 10%, set at launch                               | 100% creator or holders                                                              |
-| **After graduation** | The 0.3% Soroswap pool fee earned by DyorHQ's locked liquidity       | 50% DyorHQ, 50% creator or holders, in both the pair asset and the coin              |
+| **After graduation** | The 0.3% Soroswap pool fee earned by Alliodesk's locked liquidity    | 50% Alliodesk, 50% creator or holders, in both the pair asset and the coin           |
 
 After graduation there is no creator tax. Pool fees are collected hourly. A collection takes only the fees the locked position has earned, at most 0.5% of the position per round. The liquidity itself stays locked.
 
-DyorHQ keeps the coins it collects from pool fees. It earns no holder rewards on them, and they aren't sold automatically.
+Alliodesk keeps the coins it collects from pool fees. It earns no holder rewards on them, and they aren't sold automatically.
 
 ## Fee sharing: creator or holders
 
@@ -32,7 +32,7 @@ With fee sharing on, rewards build up for everyone who holds the coin.
 * On the curve they're paid in the pair asset. After graduation, holders also earn part of the pool fees, in the coin and in the pair asset.
 * Claim them with **Claim Rewards** under **Your Holdings** on the coin's page, or from [My Launchpad](my-launchpad.md).
 * Rewards just paid in are claimable from the next ledger, a few seconds later.
-* A coin's DEX pools are excluded from holder rewards once DyorHQ verifies them. Other contracts that hold the coin, such as lending markets and vaults, keep earning rewards that only they can claim.
+* A coin's DEX pools are excluded from holder rewards once Alliodesk verifies them. Other contracts that hold the coin, such as lending markets and vaults, keep earning rewards that only they can claim.
 
 ## Creator fees
 
@@ -53,9 +53,9 @@ The current recipient can hand the fees to another account with **Change Fee Rec
 * The review shows **Pool fees not collected yet**. You can wait for the hourly collections to take them, or change now.
 * Fees earned before a change show as **Owed to you** and are collected with **Claim Owed Fees**.
 
-### A change proposed by DyorHQ
+### A change proposed by Alliodesk
 
-DyorHQ's admin can propose a new recipient for a coin. The current recipient is protected:
+Alliodesk's admin can propose a new recipient for a coin. The current recipient is protected:
 
 1. The page shows the **Proposed recipient** and when the change **Takes effect**: after a **3-day** notice.
 2. The current recipient can tap **Veto** at any time while the proposal is pending, which cancels it.
