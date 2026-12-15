@@ -8,7 +8,7 @@
 | ---------------- | ------------------------------------------------------------ |
 | Recipients       | 2 to 100 per dispersal                                       |
 | Token            | One token per dispersal: XLM or any token you hold           |
-| DyorHQ fee       | None. You pay the Stellar network fee.                       |
+| Alliodesk fee    | None. You pay the Stellar network fee.                       |
 | Custody          | The Disperse contract never holds your funds. Each payment goes straight from you to its recipient. |
 
 To pay a single address, use **Send** instead.
@@ -46,7 +46,7 @@ The footer keeps a running **Total to send**, the number of **Recipients** and y
 
 ## Checks before you can review
 
-DyorHQ checks that every recipient exists and can receive the token. Anything that would make a payment fail is listed as an **issue to fix**, and **Review** stays off until the list is clean:
+Alliodesk checks that every recipient exists and can receive the token. Anything that would make a payment fail is listed as an **issue to fix**, and **Review** stays off until the list is clean:
 
 * A recipient **hasn't enabled** the token, so it can't receive it.
 * A recipient's account **doesn't exist yet** and the token isn't XLM. Only XLM can create an account.

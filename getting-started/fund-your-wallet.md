@@ -1,6 +1,6 @@
 # 💰 Fund Your Wallet
 
-DyorHQ runs on the Stellar testnet, so funding your wallet costs nothing. Test assets have no value.
+Alliodesk runs on the Stellar testnet, so funding your wallet costs nothing. Test assets have no value.
 
 ## What you need
 
@@ -9,7 +9,7 @@ DyorHQ runs on the Stellar testnet, so funding your wallet costs nothing. Test a
 | **XLM**  | Network fees. Every transaction after your account's setup pays its fee from your own XLM. Also a launch pair asset, and the 10 XLM launch fee. |
 | **USDC** | Swapping, and launching or trading a coin paired with USDC.                                                |
 
-DyorHQ pays the network fee of your account's setup only. Everything after that comes out of your XLM.
+Alliodesk pays the network fee of your account's setup only. Everything after that comes out of your XLM.
 
 ## Option 1: Friendbot (free test XLM)
 
@@ -21,7 +21,7 @@ You can claim it in three places:
 * The add-funds card on **Home**: **Fund with Friendbot**.
 * The **Deposit** sheet: **Fund with Friendbot**.
 
-Once it arrives, Home shows _"Funds arrived"_ and suggests your first trade.
+Once it arrives, Home shows **Funds arrived** and suggests your first trade.
 
 ## Option 2: Send test assets to your address
 
@@ -46,7 +46,7 @@ On testnet, Blend's lending pool uses its own test USDC, marked **Blend test**. 
 
 ## Why some of your XLM is locked
 
-Stellar keeps a minimum balance in every account: **1 XLM** for the account and **0.5 XLM** for each enabled asset. At setup, DyorHQ sponsors this reserve for your new account and its USDC. The app shows this part as **locked** next to your XLM balance, and it can't be swapped or sent. Profile shows the exact figure for your account.
+Stellar keeps a minimum balance in every account: **1 XLM** for the account and **0.5 XLM** for each enabled asset. At setup, Alliodesk sponsors this reserve for your new account and its USDC. The app shows this part as **locked** next to your XLM balance, and it can't be swapped or sent. Profile shows the exact figure for your account.
 
 ## Dollar values
 

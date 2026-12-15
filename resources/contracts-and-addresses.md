@@ -1,12 +1,12 @@
 # 📜 Contracts & Addresses
 
-Everything DyorHQ touches on the **Stellar testnet**. Always confirm an address here or on [StellarExpert](https://stellar.expert/explorer/testnet) before interacting with it outside the app.
+Everything Alliodesk touches on the **Stellar testnet**. Always confirm an address here or on [StellarExpert](https://stellar.expert/explorer/testnet) before interacting with it outside the app.
 
 {% hint style="info" %}
 These are testnet addresses. Stellar resets its testnet from time to time, and contracts are redeployed afterwards, so the addresses change. This page is updated with each new contract release.
 {% endhint %}
 
-## DyorHQ contracts
+## Alliodesk contracts
 
 | Contract                         | Address                                                    | What it does                                                                 |
 | -------------------------------- | ---------------------------------------------------------- | ---------------------------------------------------------------------------- |
@@ -14,7 +14,7 @@ These are testnet addresses. Stellar resets its testnet from time to time, and c
 | LP Locker                        | `CDIZ4NTKKCEETUL6RUPHCI35IRHAB7RKB5EOZFGHN7ZFPBXPCNCCWDMP` | Holds graduated coins' liquidity, locked forever, and collects its pool fees. |
 | Graduation executor (Soroswap)   | `CA7RDHGNXATQNQSIPA5P7U36NY33OPMLWICI4FFWXPYXZIWTAEBHV5BF` | Seeds a graduating coin's Soroswap pool.                                     |
 | Disperse                         | `CCCAZGM7QF64LMQFDMRQRVWFIYE4HALQONMS7MX72SA6CNS4YPSCWSXG` | Pays many recipients in one call. It has no admin, no fee and no storage, and never holds a balance. |
-| Retired launchpad                | `CDZD53SNMXM4H7GUHHCCMCCS3W3VRNSG63NXB4OPVK7OELYYIGKC5I6I` | DyorHQ's first Stellar launchpad. Sells and claims only.                     |
+| Retired launchpad                | `CDZD53SNMXM4H7GUHHCCMCCS3W3VRNSG63NXB4OPVK7OELYYIGKC5I6I` | The app's first Stellar launchpad. Sells and claims only.                    |
 
 Each launched coin is its own token contract. Its address is on its page, with **View on StellarExpert**.
 

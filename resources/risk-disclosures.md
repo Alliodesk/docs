@@ -1,14 +1,14 @@
 # ⚠️ Risk Disclosures
 
-DyorHQ is a self-custodial interface to public protocols on Stellar. Using it involves risk of loss. Please read this page before you trade, lend, launch or disperse.
+Alliodesk is a self-custodial interface to public protocols on Stellar. Using it involves risk of loss. Please read this page before you trade, lend, launch or disperse.
 
 ## General
 
-* **Self-custody means self-responsibility.** DyorHQ cannot recover a lost passkey, phrase or key, reverse a transaction, or freeze funds. See [Self-Custody & Security](../platform/self-custody-and-security.md).
+* **Self-custody means self-responsibility.** Alliodesk cannot recover a lost passkey, phrase or key, reverse a transaction, or freeze funds. See [Self-Custody & Security](../platform/self-custody-and-security.md).
 * **Nothing here is investment advice.** Prices, charts, Top Tokens, holder counts and rates are information, not recommendations.
 * **Early access, on testnet.** The app runs on Stellar's test network. Test assets have no value, and Stellar resets its testnet from time to time, which wipes accounts, balances, coins and positions. Expect rough edges.
-* **Third-party protocols.** Swaps run on Soroswap, Aquarius and the Stellar DEX, and Earn runs on Blend. DyorHQ doesn't control them. Their availability, fees and behaviour can change.
-* **Smart contract risk.** Contracts can have bugs. DyorHQ's Stellar contracts are tested and reviewed internally. No independent audit has been completed yet.
+* **Third-party protocols.** Swaps run on Soroswap, Aquarius and the Stellar DEX, and Earn runs on Blend. Alliodesk doesn't control them. Their availability, fees and behaviour can change.
+* **Smart contract risk.** Contracts can have bugs. Alliodesk's Stellar contracts are tested and reviewed internally. No independent audit has been completed yet.
 * **Network risk.** Outages and congestion can delay or fail transactions. A transaction that was sent but not confirmed may or may not have gone through: check it on StellarExpert before you repeat it.
 * **Dollar values are indicative.** On testnet they use mainnet market prices for assets that have no value.
 * **Tax.** Selling, swapping or earning tokens may be taxable where you live.
@@ -16,7 +16,7 @@ DyorHQ is a self-custodial interface to public protocols on Stellar. Using it in
 ## Swaps
 
 * Anyone can issue a Stellar asset with any code, including a real one's. Names and codes are not unique. Check the issuer or the contract.
-* Thin pools mean high price impact. Watch the **Price impact** figure and your slippage.
+* Thin pools mean high price impact. Watch the **Price impact** figure (under **See details** in Swap, and in the review) and your slippage.
 * Quotes are estimates. **Minimum received** is the only guarantee.
 * Allowing high price impact buys removes a protection. Leave it off unless you know why you need it.
 
@@ -34,7 +34,7 @@ DyorHQ is a self-custodial interface to public protocols on Stellar. Using it in
 * The creator sets a creator tax of up to 10% on every curve trade, and whether fees go to holders or to themselves. Check the coin's page before trading.
 * Graduation is not guaranteed. Most coins never fill their curve. While a full curve waits to graduate, the coin can't be traded at all. If graduation keeps failing, the launch can end in refund mode, where holders get back a fixed amount per coin that may be less than they paid.
 * Locked liquidity cannot be withdrawn by anyone, which also means it can never be "rescued".
-* Anyone can launch a coin with any name and image. The **DyorHQ Launch** badge says where a coin was made, not that DyorHQ vouches for it.
+* Anyone can launch a coin with any name and image. The **Alliodesk Launch** badge says where a coin was made, not that Alliodesk vouches for it.
 
 ## Disperse
 
@@ -48,4 +48,4 @@ Your @handle and photo are public and appear beside your launches and trades. Yo
 
 ***
 
-By using DyorHQ you accept the [Terms of Use](https://dyorhq.fun/terms).
+By using Alliodesk you accept the [Terms of Use](https://alliodesk.com/terms).

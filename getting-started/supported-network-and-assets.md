@@ -9,7 +9,7 @@
 | Fee asset          | XLM                                                                     |
 | Explorer           | [StellarExpert (testnet)](https://stellar.expert/explorer/testnet)      |
 
-The app marks the network with a **Testnet** badge. Test assets have no value, and Stellar resets its testnet from time to time, which wipes testnet accounts and balances.
+The app marks the network with a **Testnet** badge, and a band at the top of Home reads _"You're on Testnet. Test assets have no value."_ This version of Alliodesk runs on testnet only. Test assets have no value, and Stellar resets its testnet from time to time, which wipes testnet accounts and balances.
 
 ## Listed assets
 
@@ -23,7 +23,7 @@ Stellar assets and tokens use 7 decimals in the app.
 
 ## Other tokens
 
-* **DyorHQ launch coins** carry the **DyorHQ Launch** badge. Anyone can launch a coin on DyorHQ: the badge says where the coin was made, not that DyorHQ vouches for it.
+* **Alliodesk launch coins** carry the **Alliodesk Launch** badge. Anyone can launch a coin on Alliodesk: the badge says where the coin was made, not that Alliodesk vouches for it.
 * **Any other Stellar asset or token** can be found by pasting its address into search. It shows as **Unverified**. See [Adding Any Stellar Token](../spot/adding-tokens.md).
 * **Look-alikes** that carry a listed asset's code but come from another issuer or contract are marked, for example **Not the real USDC**.
 
@@ -37,7 +37,7 @@ Stellar assets and tokens use 7 decimals in the app.
 
 ## Prices
 
-Dollar values use mainnet market prices. A listed token's page names the market its price comes from, for example _"Mainnet market price (Kraken XLM/USD). Testnet XLM has no value."_ A token DyorHQ lists no market for shows **No market** in place of a price.
+Dollar values use mainnet market prices. A listed token's page names the market its price comes from, for example _"Mainnet market price (Kraken XLM/USD)."_ Testnet assets themselves have no value. A token Alliodesk lists no market for shows **No market** in place of a price.
 
 ## Device and languages
 

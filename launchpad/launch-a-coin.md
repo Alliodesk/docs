@@ -23,7 +23,7 @@ Tap **Choose Image** and pick a picture. Square images look best. A preview card
 | **Ticker**      | 2–10 letters (A–Z) or digits, without accents, spaces or symbols.                                                 |
 | **Description** | Up to 500 characters.                                                                                             |
 
-A ticker that reads like a widely traded token's (XLM, USDC, AQUA and so on) is refused: _"This ticker looks like USDC, a widely traded token this coin isn't. Choose another ticker."_
+A ticker that reads like a widely traded token's (XLM, USDC, AQUA and so on) is refused: _"This ticker looks like USDC. Choose another."_
 
 ### Pairing
 
@@ -62,7 +62,7 @@ Tap **Review**. Besides your coin and its settings, the review lists the launchp
 | **Launch fee**                   | 10 XLM           |
 | **Graduation grace**             | 1 hour           |
 | **Fallback after**               | 1 hour           |
-| **Refunds by DyorHQ after**      | 7 days           |
+| **Refunds by Alliodesk after**   | 7 days           |
 | **Refunds by anyone after**      | 30 days          |
 | **Recipient takeover notice**    | 3 days           |
 | **Recipient takeover window**    | 3 days           |
@@ -79,13 +79,13 @@ If the launchpad's terms changed after the screen showed them, nothing is signed
 ## After launch
 
 * Your coin's settings can't be changed, except its fee recipient.
-* Your image and the transactions stay public. Deleting your DyorHQ account doesn't remove a coin you launched.
+* Your image and the transactions stay public. Deleting your Alliodesk account doesn't remove a coin you launched.
 * Track it under **My Launchpad → Coins You Launched**. See [My Launchpad](my-launchpad.md).
 
 ## If you can't launch
 
 | Message                                                                      | Meaning                                              |
 | ---------------------------------------------------------------------------- | ---------------------------------------------------- |
-| _New launches are paused._                                                   | DyorHQ paused new launches for now. Existing coins keep trading. |
+| _New launches are paused._                                                   | Alliodesk paused new launches for now. Existing coins keep trading. |
 | _New launches open soon._                                                    | The launchpad isn't live on this network yet.        |
-| _This version of DyorHQ can't launch on Stellar's new launchpad yet. Update DyorHQ._ | Update the app.                              |
+| _Update Alliodesk to launch on Stellar's new launchpad._                     | Update the app.                                      |
