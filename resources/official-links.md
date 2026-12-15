@@ -7,7 +7,7 @@
 | Website        | [alliodesk.com](https://alliodesk.com)                                |
 | Help Center    | [alliodesk.gitbook.io/docs](https://alliodesk.gitbook.io/docs) (these docs) |
 | Beta           | [Join on TestFlight](https://testflight.apple.com/join/24dvKxKu) |
-| X              | [@Alliodesk](https://x.com/Alliodesk)                                 |
+| X              | [@alliodesk](https://x.com/alliodesk)                                 |
 | Support email  | [team@alliodesk.com](mailto:team@alliodesk.com)                       |
 | Terms of Use   | [alliodesk.com/terms](https://alliodesk.com/terms)                    |
 | Privacy Policy | [alliodesk.com/privacy](https://alliodesk.com/privacy)                |
@@ -29,7 +29,7 @@ These are the only official channels. Alliodesk will never DM you first, never a
 |               | **Contracts & Addresses** | Opens [Contracts & Addresses](contracts-and-addresses.md)                                                                                                                            |
 | **Get Help**  | **Contact Support**       | Emails team@alliodesk.com with the subject "Alliodesk support"                                                                                                                       |
 |               | **Report a Bug**          | Emails team@alliodesk.com with a template (what happened, what you expected, steps to reproduce); your app version, build, iOS version and device model are added automatically |
-| **Community** | **X** · @DyorHQ\_         | Opens the X profile                                                                                                                                                                  |
+| **Community** | **X** · @alliodesk        | Opens the X profile                                                                                                                                                                  |
 | **About**     | **alliodesk.com**         | Opens the website                                                                                                                                                                    |
 |               | **Terms of Use**          | Opens alliodesk.com/terms                                                                                                                                                            |
 |               | **Privacy Policy**        | Opens alliodesk.com/privacy                                                                                                                                                          |
