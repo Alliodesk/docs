@@ -10,14 +10,16 @@ This is the fastest path from zero to your first swap on Alliodesk. It takes a c
 
 ## Step 1: Sign in
 
-Open Alliodesk. The first screen shows a short tour of Swap, Earn, Launch and Disperse, the tagline _"Your all-in-one crypto app."_, a **Testnet** badge, and the ways in:
+Open Alliodesk. The first screen plays a short looping film behind the Alliodesk logo, with the tagline _"Your all-in-one crypto app."_ under it. At the top, **Stellar** has a **Testnet** badge. Tap it to read _"This version of Alliodesk runs on Stellar's test network."_ At the bottom are the ways in:
 
 * **Continue with Apple** or **Continue with Google.** A Stellar wallet only you control, opened by your Apple or Google sign-in.
 * **Continue with email.** A 6-digit code goes to your email. No password.
 * **Continue with a passkey.** Face ID or Touch ID. There is nothing to write down to get started, and a 24-word backup is available in Profile.
 * **More options.** Import a wallet from its recovery phrase or secret key, sign in with a passkey you made before, or watch an address without signing in.
 
-<figure><img src="../.gitbook/assets/01-landing.png" alt="The first screen: the tour of Swap, Earn, Launch and Disperse, the Stellar Testnet badge, Continue with Apple, Google, email or a passkey, and More options" width="375"><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/01-landing.png" alt="The first screen: a frame of the film behind the Alliodesk logo and the tagline, the Stellar Testnet line, Continue with Apple, Google, email or a passkey, and More options" width="375"><figcaption></figcaption></figure>
+
+With Reduce Motion or Low Power Mode on, the film doesn't play and a still picture shows instead. At the accessibility text sizes (Larger Accessibility Sizes in iOS Settings) the screen has no film: it shows the logo, the tagline and the ways in, followed by a short list of what you can do in Swap, Earn, Launch and Disperse.
 
 The differences between each method are in [Create Your Account](create-your-account.md).
 

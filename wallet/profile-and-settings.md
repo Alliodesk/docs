@@ -65,4 +65,4 @@ The footer reads: _"Alliodesk pays only your account setup; network fees come fr
 
 ## Sign out and delete
 
-**Sign Out** and **Delete Account** are at the bottom of Profile. Read [Export, Sign Out & Delete Account](export-sign-out-delete.md) first: with some sign-in methods, only your own backup brings a wallet back.
+**Sign Out** and **Delete Account** are at the bottom of Profile. A passkey account has **Forget This Device** in place of Sign Out, and a watched address has **Stop Watching**. Read [Export, Sign Out & Delete Account](export-sign-out-delete.md) first: with some sign-in methods, only your own backup brings a wallet back.

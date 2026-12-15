@@ -2,12 +2,12 @@
 
 Capture each on a 6.9" iPhone from the current build, in English, all in the same appearance (light or dark), on a funded testnet account. Save it under this folder with the filename below. Never show a recovery phrase, a secret key or a personal email address.
 
-Build 36 renamed the app to Alliodesk and brought new Swap screens. Retake every screenshot from an earlier build: `00-home.png`, `01-landing.png` and `02-setting-up.png` still show the old app (the DyorHQ wordmark, "DyorHQ pays it.", the old Home note) and are kept until they are retaken.
+These docs match build 39. Build 36 renamed the app to Alliodesk and brought new Swap screens; build 39 puts a looping film behind the first screen. `00-home.png`, `01-landing.png` and `02-setting-up.png`, the three the pages show today, are retaken from build 39. The others in the table are not captured yet: take them from build 39 or later.
 
 | File | Page | What to capture |
 | --- | --- | --- |
 | `00-home.png` | README.md, platform/app-tour.md | Home on a funded account: the "You're on Testnet. Test assets have no value." band, balance card (Avail. Balance, In Use), the Deposit / Withdraw / Transfer / Disperse buttons, and the tab bar (Home · Swap · Earn · Launch). |
-| `01-landing.png` | getting-started/quickstart.md | First screen, signed out: the Alliodesk wordmark, the tour picture, the Stellar Testnet line, "Your all-in-one crypto app.", Continue with Apple / Google / email / a passkey, and More options. |
+| `01-landing.png` | getting-started/quickstart.md | First screen, signed out, at the default text size with Reduce Motion and Low Power Mode off: a frame of the looping film with the Alliodesk logo on it, "Your all-in-one crypto app." under the logo, the Stellar Testnet line at the top, Continue with Apple / Google / email / a passkey, and More options. |
 | `02-setting-up.png` | getting-started/quickstart.md | "Setting up your account" with its three rows: Creating your account, Adding USDC, Checking the network fee ("Alliodesk pays it."). |
 | `03-first-task.png` | getting-started/quickstart.md | "Your first task" with the Get 10,000 test XLM button and Later. |
 | `04-all-set.png` | getting-started/quickstart.md | "You're all set" with "What do you want to try first?" and the Swap / Earn / Launch / Disperse list. |

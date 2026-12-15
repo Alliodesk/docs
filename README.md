@@ -1,7 +1,7 @@
 ---
 description: >-
-  Your all-in-one crypto app. Swap at the best price on Stellar, earn on what
-  you hold, launch coins and pay many addresses at once.
+  Alliodesk, your all-in-one crypto app. Swap at the best price on Stellar, earn
+  on what you hold, launch coins and pay many addresses at once.
 ---
 
 # 👋 Welcome to Alliodesk
@@ -36,7 +36,7 @@ Plus everything a wallet needs: a Home overview, a Portfolio with your volume an
 * **Locked liquidity.** When a launch graduates, its liquidity is locked in a pool forever. Nobody can withdraw it, Alliodesk included.
 
 {% hint style="info" %}
-Alliodesk used to be called DyorHQ. The app keeps its look: the name, the logo and the wording changed. You sign in to your account the same way as before.
+Alliodesk used to be called DyorHQ. The name, the logo and the wording changed, and the first screen now plays a looping film. The rest of the app keeps its look, and you sign in to your account the same way as before.
 {% endhint %}
 
 ## Where to start
