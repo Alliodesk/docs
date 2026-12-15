@@ -5,8 +5,9 @@
 |                |                                                                       |
 | -------------- | --------------------------------------------------------------------- |
 | Website        | [alliodesk.com](https://alliodesk.com)                                |
-| Help Center    | [dyorhq.gitbook.io/docs](https://dyorhq.gitbook.io/docs) (these docs) |
-| X              | [@DyorHQ\_](https://x.com/DyorHQ_)                                    |
+| Help Center    | [alliodesk.gitbook.io/docs](https://alliodesk.gitbook.io/docs) (these docs) |
+| Beta           | [Join on TestFlight](https://testflight.apple.com/join/24dvKxKu) |
+| X              | [@alliodesk](https://x.com/alliodesk)                                 |
 | Support email  | [team@alliodesk.com](mailto:team@alliodesk.com)                       |
 | Terms of Use   | [alliodesk.com/terms](https://alliodesk.com/terms)                    |
 | Privacy Policy | [alliodesk.com/privacy](https://alliodesk.com/privacy)                |
@@ -14,10 +15,6 @@
 
 {% hint style="warning" %}
 These are the only official channels. Alliodesk will never DM you first, never ask for your password, recovery phrase or secret key, and never ask you to "validate" or "sync" your wallet on a website. Anyone doing so is not Alliodesk.
-{% endhint %}
-
-{% hint style="info" %}
-Alliodesk used to be called DyorHQ. The X account keeps its handle, @DyorHQ\_, and these docs are at dyorhq.gitbook.io.
 {% endhint %}
 
 ## In-app help
@@ -32,7 +29,7 @@ Alliodesk used to be called DyorHQ. The X account keeps its handle, @DyorHQ\_, a
 |               | **Contracts & Addresses** | Opens [Contracts & Addresses](contracts-and-addresses.md)                                                                                                                            |
 | **Get Help**  | **Contact Support**       | Emails team@alliodesk.com with the subject "Alliodesk support"                                                                                                                       |
 |               | **Report a Bug**          | Emails team@alliodesk.com with a template (what happened, what you expected, steps to reproduce); your app version, build, iOS version and device model are added automatically |
-| **Community** | **X** · @DyorHQ\_         | Opens the X profile                                                                                                                                                                  |
+| **Community** | **X** · @alliodesk        | Opens the X profile                                                                                                                                                                  |
 | **About**     | **alliodesk.com**         | Opens the website                                                                                                                                                                    |
 |               | **Terms of Use**          | Opens alliodesk.com/terms                                                                                                                                                            |
 |               | **Privacy Policy**        | Opens alliodesk.com/privacy                                                                                                                                                          |

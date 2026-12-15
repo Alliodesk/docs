@@ -28,12 +28,12 @@ Tap **Continue with Apple** or **Continue with Google** and finish the sign-in s
 There is no password to make or remember.
 
 {% hint style="info" %}
-If your account was made with an email **and a password** in DyorHQ, as Alliodesk was called before, it won't open here. The app tells you _"This email has an account with a password."_ and offers **Use Email and password**. You can also open it from **More options** → **Email and password**.
+If your account was made with an email **and a password** in an earlier version of the app, it won't open here. The app tells you _"This email has an account with a password."_ and offers **Use Email and password**. You can also open it from **More options** → **Email and password**.
 {% endhint %}
 
 ## Passkey
 
-Tap **Continue with a passkey**. Alliodesk uses your Alliodesk passkey on this iPhone, or makes a new one if you have none. A passkey you made when the app was called DyorHQ still works. You confirm with Face ID or Touch ID.
+Tap **Continue with a passkey**. Alliodesk uses your Alliodesk passkey on this iPhone, or makes a new one if you have none. A passkey you made in an earlier version of the app still works. You confirm with Face ID or Touch ID.
 
 * Your wallet's key comes from your passkey each time it is needed. It isn't stored anywhere.
 * The same passkey gives the same wallet on any device.
@@ -48,7 +48,7 @@ If you close the passkey sheet, the app offers **Create a new account** or **Use
 
 * **Recovery phrase or secret key.** Opens **Import a wallet**. Enter a recovery phrase of 12, 15, 18, 21 or 24 words, or a Stellar secret key (it starts with S and has 56 characters). A **Wallet found** card shows the address it opens: check that it is the address you expect, then tap **Import**. The key is kept in your iPhone's Keychain. If Alliodesk goes to the background while you type, the field is cleared.
 * **I already have a passkey.** Signs in with the passkey you made before.
-* **Email and password.** Only for accounts made with an email and a password in DyorHQ, as Alliodesk was called before. Your password unlocks the account, and Alliodesk can't recover it. A password reset makes a new, empty wallet: the old wallet still needs the old password.
+* **Email and password.** Only for accounts made with an email and a password in an earlier version of the app. Your password unlocks the account, and Alliodesk can't recover it. A password reset makes a new, empty wallet: the old wallet still needs the old password.
 
 ### Without signing in
 
