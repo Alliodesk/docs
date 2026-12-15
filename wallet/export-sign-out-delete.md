@@ -28,7 +28,7 @@ Key export isn't available for these accounts yet. The **Export Wallet** row rea
 
 ### Email and password accounts
 
-An account made with an email and a password in an earlier version of the app, when it was called DyorHQ, can show its Stellar secret key under **Export Wallet**, like an imported wallet.
+An account made with an email and a password in an earlier version of the app can show its Stellar secret key under **Export Wallet**, like an imported wallet.
 
 ### Watched addresses
 
@@ -100,4 +100,4 @@ Deletion cannot be undone.
 
 ## Accounts from an earlier version
 
-If your account had a wallet on the Monad network in an earlier version of the app, when it was called DyorHQ, Profile shows a **Monad wallet** row. That wallet is still yours. Alliodesk no longer shows its balances or signs for it: tap **Export Key** and import the key into a wallet app that supports Monad to move what it holds.
+If your account had a wallet on the Monad network in an earlier version of the app, Profile shows a **Monad wallet** row. That wallet is still yours. Alliodesk no longer shows its balances or signs for it: tap **Export Key** and import the key into a wallet app that supports Monad to move what it holds.

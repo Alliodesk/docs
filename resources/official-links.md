@@ -5,7 +5,8 @@
 |                |                                                                       |
 | -------------- | --------------------------------------------------------------------- |
 | Website        | [alliodesk.com](https://alliodesk.com)                                |
-| Help Center    | [dyorhq.gitbook.io/docs](https://dyorhq.gitbook.io/docs) (these docs) |
+| Help Center    | [alliodesk.gitbook.io/docs](https://alliodesk.gitbook.io/docs) (these docs) |
+| Beta           | [Join on TestFlight](https://testflight.apple.com/join/24dvKxKu) |
 | X              | [@DyorHQ\_](https://x.com/DyorHQ_)                                    |
 | Support email  | [team@alliodesk.com](mailto:team@alliodesk.com)                       |
 | Terms of Use   | [alliodesk.com/terms](https://alliodesk.com/terms)                    |
@@ -17,7 +18,7 @@ These are the only official channels. Alliodesk will never DM you first, never a
 {% endhint %}
 
 {% hint style="info" %}
-Alliodesk used to be called DyorHQ. The X account keeps its handle, @DyorHQ\_, and these docs are at dyorhq.gitbook.io.
+The X account still uses its earlier handle, @DyorHQ\_.
 {% endhint %}
 
 ## In-app help

@@ -36,7 +36,7 @@ Plus everything a wallet needs: a Home overview, a Portfolio with your volume an
 * **Locked liquidity.** When a launch graduates, its liquidity is locked in a pool forever. Nobody can withdraw it, Alliodesk included.
 
 {% hint style="info" %}
-Alliodesk used to be called DyorHQ. The name, the logo and the wording changed, and the first screen now plays a looping film. The rest of the app keeps its look, and you sign in to your account the same way as before.
+**Alliodesk is live.** Join the beta on TestFlight: [testflight.apple.com/join/24dvKxKu](https://testflight.apple.com/join/24dvKxKu). It runs on Stellar's test network, so test assets have no value.
 {% endhint %}
 
 ## Where to start

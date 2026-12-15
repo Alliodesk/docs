@@ -3,7 +3,7 @@
 This is the fastest path from zero to your first swap on Alliodesk. It takes a couple of minutes once you have the app.
 
 {% hint style="info" %}
-**Early access, on testnet.** Alliodesk is not on the App Store yet, and this version runs on Stellar's test network. Test assets have no value. Visit [alliodesk.com](https://alliodesk.com) to find out how to get access.
+**Early access, on testnet.** Alliodesk is in beta on TestFlight, and this version runs on Stellar's test network. Test assets have no value. [Join the beta on TestFlight](https://testflight.apple.com/join/24dvKxKu): install Apple's TestFlight app if you don't have it, then open the link on your iPhone.
 {% endhint %}
 
 **Requirements:** an iPhone running iOS 18 or later.
